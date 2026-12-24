@@ -1,9 +1,10 @@
 // Festina Lente — the website as a search engine without JavaScript gets it: addresses, languages, texts, structured data, sitemap.
-// Usage: node tests/site.test.js <folder made by tools/build-public.js>      No browser and no network.
+// Usage: node tests/site.test.js <folder made by tools/build-public.js> [--copy=https://…/ as given there]      No browser and no network.
 'use strict';
 const fs = require('fs'), path = require('path'), assert = require('assert'), DIR = path.resolve(process.argv[2] || (console.error('folder?'), process.exit(2))), SITE = 'https://festina-lente.kabai.name/', LANGS = ['en', 'hu', 'ro', 'de'];
+const to = process.argv.find(a => a.startsWith('--copy=')), copy = to && require('../tools/mirror.js')(to.slice(7), SITE);   // a copy is read without its marks: everything below must be true for it too
 let n = 0; const t = (name, fn) => { try { fn(); n++; } catch (e) { console.log('FAIL ' + name + ': ' + e.message.slice(0, 600)); process.exitCode = 1; } };
-const has = u => { let p = path.join(DIR, decodeURI(u)); if (u === '' || u.endsWith('/')) p = path.join(p, 'index.html'); return fs.existsSync(p) && fs.statSync(p).isFile() ? p : null; }, rd = u => fs.readFileSync(has(u) || path.join(DIR, u), 'utf8');
+const has = u => { let p = path.join(DIR, decodeURI(u)); if (u === '' || u.endsWith('/')) p = path.join(p, 'index.html'); return fs.existsSync(p) && fs.statSync(p).isFile() ? p : null; }, raw = u => fs.readFileSync(has(u) || path.join(DIR, u), 'utf8'), rd = u => (copy ? copy.undo(raw(u), u === '' || u.endsWith('/') ? u + 'index.html' : u) : raw(u));
 const TRANSLATED = ['', 'demo/', 'playground/', 'docs/', 'about/', 'gallery/'], OWN = ['proverbia/', 'memoria/'], all = LANGS.flatMap(l => TRANSLATED.concat(OWN).map(p => ({ l, p, u: l + '/' + p })));
 const un = s => s.replace(/&lt;/g, '<').replace(/&quot;/g, '"').replace(/&amp;/g, '&'), one = (h, re) => { const m = [...h.matchAll(re)]; assert.strictEqual(m.length, 1, re + ' ' + m.length + '×'); return un(m[0][1]); };
 const text = h => un(h.replace(/<(script|style|pre|noscript)[\s\S]*?<\/\1>/g, ' ').replace(/[\s\S]*<main[^>]*>/, '').replace(/<\/main>[\s\S]*/, '').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
@@ -57,7 +58,13 @@ t('other paths and the workshop: in every language, plain links', () => {
   const P = require('../site/paths.js'); assert.strictEqual(P.length, 6); LANGS.forEach((l, k) => { const h = page[l + '/docs/'], s = h.slice(h.indexOf('id="paths"'), h.indexOf('id="questions"')); for (const x of P) { assert.ok(s.includes('<a href="' + x.url + '">' + x.name + '</a>') && un(s).includes(x.when[k]), l + ' ' + x.name); assert.ok(!/[?#]/.test(x.url)); }
     assert.ok(h.includes('id="workshop"') && h.includes('CONTRIBUTING.txt"')); for (const p of ['', 'playground/']) assert.ok(/docs\/#paths"/.test(page[l + '/' + p]), l + '/' + p); }); assert.ok(has('CONTRIBUTING.txt'));
 });
-t('sitemap and robots.txt', () => {
+if (copy) t('the copy: out of search results, its own picture, a link to the original on every page, no files that speak for the original address', () => {
+  const html = fs.readdirSync(DIR, { recursive: true }).map(String).filter(f => f.endsWith('.html')); assert.strictEqual(html.length, 45);
+  for (const f of html) { const h = raw(f), u = f.replace(/index\.html$/, ''), foot = h.includes('<footer class="footer"'); assert.strictEqual((h.match(/<meta name="robots" content="noindex/g) || []).length, 1, f); assert.ok(!/http-equiv="refresh/.test(h), f); assert.strictEqual(foot, !/^examples|item\.html$/.test(f), f); if (!foot) continue;
+    assert.strictEqual(one(h, /property="og:image" content="([^"]+)"/g), copy.at + 'site/share.jpg'); assert.ok(one(h, /<link rel="canonical" href="([^"]+)"/g).startsWith(SITE)); const c = h.slice(h.indexOf('<p class="foot-links copy-of">'), h.indexOf('</footer>')); for (const l of LANGS) assert.ok(c.includes('<span lang="' + l + '">')); assert.strictEqual(c.split('href="' + SITE + u + '"').length, 5, f); assert.ok(h.includes('href="https://github.com/zolikabai/festina-lente"'), f); }
+  for (const f of copy.OMIT) assert.ok(!has(f), f);
+});
+else t('sitemap and robots.txt', () => {
   const x = rd('sitemap.xml'), loc = [...x.matchAll(/<loc>([^<]+)</g)].map(m => m[1]); assert.deepStrictEqual(loc.slice().sort(), all.map(y => SITE + y.u).sort()); assert.ok(!/lastmod/.test(x));
   for (const m of x.matchAll(/<image:loc>([^<]+)</g)) assert.ok(has(m[1].replace(SITE, ''))); assert.ok(has('site/share.jpg')); const r = rd('robots.txt'); assert.ok(/^User-agent: \*\nAllow: \/$/m.test(r) && !/Disallow/.test(r) && r.includes('Sitemap: ' + SITE + 'sitemap.xml'));
   for (const m of rd('llms.txt').matchAll(/\]\((https:\/\/festina[^)]+)\)/g)) assert.ok(has(m[1].replace(SITE, '')), m[1]);

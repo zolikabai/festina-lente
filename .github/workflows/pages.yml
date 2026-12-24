@@ -1,0 +1,44 @@
+# A copy of the website on GitHub Pages. Needs once: Settings → Pages → Source: GitHub Actions.
+# Starts by hand (Actions → pages → Run workflow), and after a successful release. Never for a pull request.
+# "workflow_run" and not "release": a release made with GitHub's own token starts no other workflow.
+name: pages
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: [release]
+    types: [completed]
+permissions: {}
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    env:
+      REPO: ${{ github.repository }}
+      REF: ${{ github.event.workflow_run.head_branch || 'main' }}   # the tag of the release, or the branch main
+      COPY: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+    steps:
+      - run: git clone --depth 1 --branch "$REF" "https://github.com/$REPO.git" .
+      - run: node tests/unit.test.js
+      - run: node tools/build-public.js "$RUNNER_TEMP/site" "--copy=$COPY" && node tests/site.test.js "$RUNNER_TEMP/site" "--copy=$COPY"
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf   # v5.0.1
+        with:
+          path: ${{ runner.temp }}/site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346   # v5.0.1

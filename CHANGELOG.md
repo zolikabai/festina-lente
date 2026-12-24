@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- **Website**: `tools/build-public.js --copy=https://…/` builds the same pages for a second address, and a workflow publishes that copy on GitHub Pages. The component is unchanged.
+
 ## 0.1.0 — Christmas 2026
 The first public release.
 

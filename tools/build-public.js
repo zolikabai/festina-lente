@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Copies the public website into an empty folder, from an explicit list of files. Nothing else is ever published.
-// Usage: node tools/build-public.js <empty-or-new-folder>
+// Usage: node tools/build-public.js <empty-or-new-folder> [--copy=https://…/]      --copy: for a second address, see mirror.js
 'use strict';
 const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..'), OUT = path.resolve(process.argv[2] || (console.error('output folder?'), process.exit(2)));
@@ -28,11 +28,12 @@ if (fs.existsSync(OUT) && fs.readdirSync(OUT).length) { console.error('not empty
 // the texts of the pages, read from the same files the browser reads
 const root = {}; for (const f of ['site/i18n.js', 'site/pages-text.js', 'site/paths.js', 'demo/worlds-text.js', 'demo/demo-text.js', 'demo/item-text.js']) new Function('window', fs.readFileSync(path.join(ROOT, f), 'utf8'))(root);
 const { VERSION, core, named } = require('./package.js'), page = require('./site-page.js')(root, VERSION, noGitHub), LANGS = page.LANGS;
+const to = process.argv.find(a => a.startsWith('--copy=')), copy = to && require('./mirror.js')(to.slice(7), page.SITE);
 const ready = [], add = (f, s) => {   // first everything is read and checked, then written
   if (noGitHub && f.endsWith('.html')) s = s.replace(/ ?<a [^>]*href="https:\/\/github\.com\/[^>]*>[^<]*<\/a>/g, '');
   const bad = s.match(PRIVATE); if (bad) { console.error('private text in ' + f + ': ' + bad[0]); process.exit(1); }
   if (f.endsWith('.html') && !f.startsWith('examples/') && !f.endsWith('demo/item.html') && !(s.includes('og:image"') && s.includes('rel="canonical"') && s.includes('application/ld+json') && !/noindex/.test(s))) { console.error('not ready for sharing: ' + f); process.exit(1); }
-  ready.push([f, s]);
+  if (!copy) ready.push([f, s]); else if (!copy.OMIT.includes(f)) ready.push([f, copy.mark(s, f)]);
 };
 // every page five times: once at its old address, in the language of the browser, and once for each language at an address of its own
 for (const f of FILES) {

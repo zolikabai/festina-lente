@@ -1,5 +1,5 @@
 // Festina Lente — tests of the public website as it is published (the folder made by tools/build-public.js).
-// ENGINE: chromium (default) · firefox · webkit. BASE: where that folder is served.
+// ENGINE: chromium (default) · firefox · webkit. BASE: where that folder is served. COPY: the address given with --copy, when the folder is a copy for a second address.
 'use strict';
 const PATHS = require('../../site/paths.js');   // other projects: their names and addresses are the same in every language
 const LIST = 'proverbs', WORLD = 'proverbia', ROW = '.proverb a';
@@ -10,6 +10,7 @@ const ENGINE = process.env.ENGINE || 'chromium', BASE = process.env.BASE, OUT = 
 fs.mkdirSync(OUT + '/screenshots', { recursive: true });
 let pass = 0, fail = 0; const results = [];
 function check(ok, name, info) { results.push({ ok: !!ok, name, info }); if (ok) pass++; else { fail++; console.log('FAIL [' + ENGINE + '] ' + name + (info !== undefined ? ' — ' + JSON.stringify(info).slice(0, 700) : '')); } }
+const COPY = process.env.COPY || '', ORIGINAL = 'https://festina-lente.kabai.name/';
 const PAGES = { landing: '/', demo: '/demo/', playground: '/playground/', docs: '/docs/', about: '/about/' };
 const LOCALE = { en: 'en-GB', hu: 'hu-HU', ro: 'ro-RO', de: 'de-DE' };
 const QUESTION = { en: 'What if the internet', hu: 'Mi lenne, ha', ro: 'Cum ar fi dacă', de: 'Wie wäre es' };
@@ -40,7 +41,7 @@ const waitCount = (p, s, n) => p.waitForFunction(([s, n]) => { const l = documen
         await each(Object.keys(LOCALE), async l => {
           const p = await open(url, { locale: LOCALE[l], viewport: { width: 390, height: 844 } }); await p.waitForTimeout(500);
           const r = await p.evaluate(() => ({ lang: document.documentElement.lang, title: document.title, robots: !!document.querySelector('meta[name=robots]'), junk: (Array.from(document.querySelectorAll('header, main > *:not(pre), footer')).map(n => { const c = n.cloneNode(true); c.querySelectorAll('pre, script, style, noscript').forEach(x => x.remove()); return c.textContent; }).join(' ').match(/undefined|\{\w+\}|\bnull\b/) || [])[0], empty: Array.from(document.querySelectorAll('[data-t]')).filter(n => !n.textContent.trim()).map(n => n.dataset.t) }));
-          check(r.lang === l && !r.robots && !r.junk && !r.empty.length && r.title.startsWith('Festina Lente — '), name + ' follows a ' + l + ' browser', r);
+          check(r.lang === l && r.robots === !!COPY && !r.junk && !r.empty.length && r.title.startsWith('Festina Lente — '), name + ' follows a ' + l + ' browser', r);
           seen[name][l] = { words: await words(p), title: r.title };
           if (name === 'landing') check((await p.textContent('.question')).startsWith(QUESTION[l]), 'opening question in ' + l);
           if (ENGINE === 'chromium') await p.screenshot({ path: `${OUT}/screenshots/${name}-${l}-390.png` });
@@ -109,10 +110,10 @@ const waitCount = (p, s, n) => p.waitForFunction(([s, n]) => { const l = documen
       await p.$eval('[data-field="theme"][data-value="modern"]', b => b.click()); check((await p.textContent('#code')).includes('data-fl-theme="modern"'), 'the code follows the settings'); await p.$eval('#reset', b => b.click()); check(!(await p.textContent('#code')).includes('modern'), 'reset');
     },
     async sharing() {   // what a link preview reads: the file as sent, without running anything
-      const SITE = 'https://festina-lente.kabai.name/', get = async u => (await (await browser.newContext()).request.get(BASE + u)), titles = new Set();
+      const SITE = ORIGINAL, get = async u => (await (await browser.newContext()).request.get(BASE + u)), titles = new Set();
       const all = ['en', 'hu', 'ro', 'de'].flatMap(l => ['', 'about/', 'demo/', 'playground/', 'docs/', 'proverbia/', 'memoria/', 'gallery/'].map(u => [l + '/' + u, l]));
       for (const [u, l] of all) { const h = await (await get('/' + u)).text(), m = n => (h.match(new RegExp('(?:property|name)="' + n + '" content="([^"]*)"')) || [])[1];
-        titles.add(m('og:title')); check(h.includes('<html lang="' + l + '"') && h.includes('<link rel="canonical" href="' + SITE + u + '">') && m('og:url') === SITE + u && m('og:title') && m('og:description').length > 40 && m('description') === m('og:description') && m('og:image') === SITE + 'site/share.jpg' && m('og:image:alt').length > 40 && !/noindex/.test(h), 'sharing: /' + u, [m('og:title'), m('og:url'), m('og:description')]); }
+        titles.add(m('og:title')); check(h.includes('<html lang="' + l + '"') && h.includes('<link rel="canonical" href="' + SITE + u + '">') && m('og:url') === SITE + u && m('og:title') && m('og:description').length > 40 && m('description') === m('og:description') && m('og:image') === (COPY || SITE) + 'site/share.jpg' && m('og:image:alt').length > 40 && /noindex/.test(h) === !!COPY, 'sharing: /' + u, [m('og:title'), m('og:url'), m('og:description')]); }
       check(titles.size === all.length, 'every page has its own title', [...titles]); const i = await get('/site/share.jpg'); check(i.status() === 200 && i.headers()['content-type'] === 'image/jpeg' && (await i.body()).length < 300000, 'the picture is there', i.headers()); check(/noindex/.test(await (await get('/demo/item.html')).text()), 'single records stay out of search engines');
     },
     async story() {
@@ -129,14 +130,14 @@ const waitCount = (p, s, n) => p.waitForFunction(([s, n]) => { const l = documen
     },
     async links() {
       const p = await open('/'), todo = [BASE + '/'], done = new Map();
-      while (todo.length) { const u = todo.pop(), [page, frag] = u.split('#'); if (done.has(u)) continue; if (!page.startsWith(BASE)) { done.set(u, page === 'https://github.com/zolikabai/festina-lente' || PATHS.some(x => x.url === u) ? 200 : 'outside'); continue; }
+      while (todo.length) { const u = todo.pop(), [page, frag] = u.split('#'); if (done.has(u)) continue; if (!page.startsWith(BASE)) { done.set(u, page === 'https://github.com/zolikabai/festina-lente' || PATHS.some(x => x.url === u) || (COPY && page.startsWith(ORIGINAL)) ? 200 : 'outside'); continue; }
         if (/\.(zip|txt)$/.test(page)) { done.set(u, (await p.request.get(page)).status()); continue; }
         const r = await p.goto(page); await p.waitForTimeout(150); done.set(u, ![200, 304].includes(r.status()) ? r.status() : frag && !(await p.evaluate(f => !!document.getElementById(f), frag)) ? 'no #' + frag : 200);
         if (!frag && !/item\.html/.test(u)) for (const h of await p.$$eval('a[href]', a => a.filter(x => !x.closest('#frame, .fl-root, [data-fl-items]')).map(x => x.href))) if (!done.has(h)) todo.push(h); }
       const wrong = [...done].filter(x => x[1] !== 200); check(done.size >= 8 && !wrong.length, 'every link and anchor works, only the source code and the six other paths are elsewhere (' + done.size + ')', wrong);
       const codes = await each(['/.git/config', '/README.md', '/CHANGELOG.md', '/package/README.md', '/dist/BUILD.json', '/docs/LIMITATIONS.md', '/tests/unit.test.js', '/tools/serve.js', '/examples/themes.html', '/SHA256SUMS', '/content/content-provenance.json', '/demo/memoria.js', '/src/', '/site/', '/site/flags/', '/demo/art/'], async u => [u, (await p.request.get(BASE + u)).status()]);
       check(codes.every(c => c[1] === 404 || c[1] === 403), 'nothing private is reachable, no folder listing', codes);
-      const h = (await p.request.get(BASE + '/')).headers(); check(!h['x-robots-tag'] && /default-src 'self'/.test(h['content-security-policy'] || ''), 'server headers: open for search engines, content policy', h);
+      const h = (await p.request.get(BASE + '/')).headers(); check(!h['x-robots-tag'] && (COPY || /default-src 'self'/.test(h['content-security-policy'] || '')), 'server headers: open for search engines, content policy', h);
       const n = await (await browser.newContext({ javaScriptEnabled: false })).newPage(); for (const u of Object.values(PAGES)) { await n.goto(BASE + u); check(await n.locator('.noscript').first().isVisible() || await n.locator('.story').first().isVisible() || (await n.locator('main').innerText()).length > 4000, 'without JavaScript an explanation at ' + u); }
     }
   };

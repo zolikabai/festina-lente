@@ -123,6 +123,7 @@ node tools/build-release.js out/release     # the three archives and SHA256SUMS 
 node tools/build-public.js out/site         # the website as published, with the pages in four languages
 node tests/site.test.js out/site            # languages, links, structured data and sitemap of that website
 node tools/serve.js 8481 127.0.0.1 out/site # … and served
+node tools/build-public.js out/copy --copy=https://you.github.io/festina-lente/   # the same website for a second address, for example GitHub Pages
 bash tests/run-browser.sh /tmp/festina      # browser tests, with Docker; needs the two servers above
 ```
 
