@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Festina Lente — asynchronous provider example</title>
+<link rel="stylesheet" href="../src/festina-lente.css">
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
+  section { border: 1px solid #ccc; border-radius: .6rem; padding: 1rem 1.2rem; margin: 1.5rem 0; }
+  .rows { columns: 3 8rem; list-style: none; padding: 0; font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<h1>Asynchronous provider</h1>
+<p>Items are produced on demand by a local function (a stand-in for <code>fetch</code>). Only displayed items exist in the page.</p>
+<p>The third source repeats some records and fails once. The list still shows every item exactly once, in order.</p>
+
+<section id="large" aria-labelledby="large-h">
+  <h2 id="large-h">10 000 logical items, batches of at most 500</h2>
+  <ul class="rows" data-fl-items></ul>
+</section>
+
+<section id="unknown" aria-labelledby="unknown-h">
+  <h2 id="unknown-h">Unknown total (the source ends after 50)</h2>
+  <ul class="rows" data-fl-items></ul>
+</section>
+
+<section id="repeating" aria-labelledby="repeating-h">
+  <h2 id="repeating-h">A source that repeats records (30 different items in 40 records)</h2>
+  <ul class="rows" data-fl-items></ul>
+</section>
+
+<script src="../src/festina-lente.js" data-fl-manual></script>
+<script>
+  // A stand-in for a server endpoint: async, honours `signal`, returns { items, total? , done? }.
+  const requests = window.requests = {};   // per collection, for the tests
+  const source = (name, count, withTotal) => async ({ consumed, limit, signal }) => {
+    requests[name] = (requests[name] || 0) + 1;
+    await new Promise((ok, no) => { const t = setTimeout(ok, 60); signal && signal.addEventListener('abort', () => { clearTimeout(t); no(new Error('aborted')); }); });
+    const end = Math.min(count, consumed + limit), items = [];
+    for (let i = consumed; i < end; i++) items.push({ id: i, label: '#' + (i + 1) });
+    return withTotal ? { items, total: count } : { items, done: end >= count };
+  };
+  const row = item => { const li = document.createElement('li'); li.textContent = item.label; return li; };
+  FestinaLente.create(document.getElementById('large'), { id: 'large', total: 10000, maxBatch: 500, provider: source('large', 10000, true), render: row });
+  FestinaLente.create(document.getElementById('unknown'), { id: 'unknown', provider: source('unknown', 50, false), render: row });
+
+  // Every third item is delivered twice. The source is cut by records, so it is read with `consumed`; `id` tells the component what it has already.
+  const records = [];
+  for (let i = 0; i < 30; i++) { records.push({ id: i, label: '#' + (i + 1) }); if (i % 3 === 2) records.push({ id: i, label: '#' + (i + 1) }); }
+  let fail = true;
+  FestinaLente.create(document.getElementById('repeating'), {
+    id: 'repeating', step: 6, render: row,
+    provider: async ({ consumed, limit }) => {
+      if (consumed > 10 && fail) { fail = false; throw new Error('not reachable'); }   // the visitor sees Retry
+      return { items: records.slice(consumed, consumed + limit), done: consumed + limit >= records.length };
+    }
+  });
+</script>
+</body>
+</html>

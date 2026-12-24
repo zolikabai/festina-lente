@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Festina Lente — reading position fixture</title>
+<link rel="stylesheet" href="../../src/festina-lente.css"><link rel="stylesheet" href="../../src/festina-header.css">
+<style>
+html{scroll-padding-top:calc(var(--fh-height,0px) + .5rem)} body{margin:0;font:17px/1.5 serif} header{background:#eee;height:56px} section{padding:16px;border-bottom:1px solid #999}
+ol,ul{margin:0;padding:0;list-style:none} li{padding:12px 0;border-bottom:1px dotted #999} .g{display:grid;grid-template-columns:repeat(2,1fr);gap:8px} @media(min-width:700px){.g{grid-template-columns:repeat(4,1fr)}} .g img{width:100%;display:block} .tail{height:1400px}
+</style></head><body><header id="h">Header</header><p style="height:300px;margin:0">Intro</p>
+<!-- technical regression fixture: 257 items per list; ?kind=static|gallery|async -->
+<section id="a"><ol data-fl-items></ol></section><section id="b"><ol data-fl-items></ol></section><div class="tail">Footer</div>
+<script src="../../src/festina-header.js"></script><script src="../../src/festina-lente.js" data-fl-manual></script>
+<script>
+const kind=new URLSearchParams(location.search).get('kind')||'static',N=257;
+// images without declared size, arriving late: the hardest layout for a reading position
+const pic=(li,i)=>{const im=document.createElement('img');im.alt='';li.append(im);setTimeout(()=>{im.src='data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="100" height="'+(60+i%5*15)+'"><rect width="100" height="200" fill="hsl('+i*37%360+' 40% 60%)"/></svg>')},150+i%7*40)};
+for(const id of ['a','b']){const host=document.getElementById(id),list=host.querySelector('ol');
+  const make=i=>{const li=document.createElement('li');li.dataset.n=i+1;li.append('Item '+(i+1)+(i%3?'':' — a somewhat longer line of text that wraps on a small screen'));if(kind==='gallery')pic(li,i);return li};
+  if(kind==='gallery')list.className='g';
+  if(kind==='static'){for(let i=0;i<N;i++)list.append(make(i));FestinaLente.create(host)}
+  else FestinaLente.create(host,{total:N,render:i=>make(i),provider:async({offset,limit})=>{await new Promise(r=>setTimeout(r,kind==='async'?350:20));return{items:Array.from({length:Math.min(limit,N-offset)},(_,k)=>offset+k),total:N}}})}
+FestinaHeader.attach(document.getElementById('h'));
+</script></body></html>

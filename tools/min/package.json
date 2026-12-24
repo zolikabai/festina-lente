@@ -1,0 +1,6 @@
+{
+  "name": "festina-lente-minify",
+  "private": true,
+  "description": "Release-time tool only. Nobody who uses the component needs it.",
+  "devDependencies": { "esbuild": "0.25.12" }
+}

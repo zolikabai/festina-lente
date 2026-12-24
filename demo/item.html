@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Festina Lente — item</title>
+<script>try{var t=localStorage.getItem('festina-demo.theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;if(localStorage.getItem('festina-demo.flags')==='off')document.documentElement.dataset.flags='off';var s=localStorage.getItem('festina-demo.size');if(s==='115'||s==='130')document.documentElement.style.fontSize=s+'%';}catch(e){}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%232f5d46'/%3E%3Cpath d='M9 19c2-6 12-6 14 0' stroke='%23f6efe2' stroke-width='2.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="demo.css">
+<link rel="stylesheet" href="../site/site.css">
+</head>
+<body class="site text-page">
+<a class="skip" href="#main" data-t="skip">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="brand" href="../index.html" aria-label="Festina Lente"><span aria-hidden="true">🐢🐇</span><span class="brand-name">Festina Lente</span></a>
+    <nav class="site-nav" data-t-label="nav" aria-label="Pages">
+      <a href="../demo/index.html" data-t="navDemo">Demo</a><a href="../playground/index.html" data-t="navGround">Playground</a><a href="../docs/index.html" data-t="navDocs">Docs</a><a href="../about/index.html" data-t="navAbout">About</a>
+    </nav>
+    <div class="tools">
+      <div class="langs" role="group" data-t-label="lang" aria-label="Language">
+        <button type="button" class="tool lang" data-lang="en" aria-label="English"><img class="flag" src="../site/flags/gb.svg" width="20" height="15" alt=""><span class="code">EN</span></button><button type="button" class="tool lang" data-lang="hu" aria-label="Magyar"><img class="flag" src="../site/flags/hu.svg" width="20" height="15" alt=""><span class="code">HU</span></button><button type="button" class="tool lang" data-lang="ro" aria-label="Română"><img class="flag" src="../site/flags/ro.svg" width="20" height="15" alt=""><span class="code">RO</span></button><button type="button" class="tool lang" data-lang="de" aria-label="Deutsch"><img class="flag" src="../site/flags/de.svg" width="20" height="15" alt=""><span class="code">DE</span></button>
+      </div>
+      <button type="button" class="tool" id="theme-btn"><span aria-hidden="true" class="pict" id="theme-pict">◐</span></button>
+    </div>
+  </div>
+</header>
+
+<main class="item-page" id="main" tabindex="-1">
+  <noscript><div class="noscript"><p>EN: Please turn on JavaScript to see this page.</p><p lang="hu">HU: Az oldalhoz kapcsold be a JavaScriptet.</p><p lang="ro">RO: Activează JavaScript pentru a vedea pagina.</p><p lang="de">DE: Bitte aktiviere JavaScript für diese Seite.</p></div></noscript>
+  <p><a class="back" id="back" href="index.html">← Back to the list</a></p>
+  <p class="synthetic" id="kind"></p>
+  <h1 id="title">…</h1>
+  <p id="text"></p>
+  <dl class="record" id="record" hidden></dl>
+  <p class="fine" id="checked"></p>
+</main>
+<script src="../src/festina-prefs.js"></script>
+<script src="../site/i18n.js"></script>
+<script src="../site/pages-text.js"></script>
+<script src="../site/site.js"></script>
+<script src="proverbia.js"></script>
+<script src="item-text.js"></script>
+<script>
+(function () {
+  'use strict';
+  var L = FLItemText;
+  var $ = function (id) { return document.getElementById(id); }, put = function (s, n) { return s.replace(/\{\w+\}/, function () { return n; }); };
+  FLSite.start(function () {   // header, language and theme are the shared ones
+    var l = L[FLSite.lang()], q = new URLSearchParams(location.search), it = q.get('c') === 'proverbia' ? FLProverbia.get(q.get('id')) : null;   // a wrong address never shows another entry
+    var box = $('record'), title = $('title'), back = $('back');
+    back.textContent = l.back; back.href = 'index.html#proverbia';
+    box.hidden = !it; box.replaceChildren(); $('text').textContent = it ? '' : l.noneText; $('checked').textContent = it ? l.checked : ''; $('kind').textContent = it ? put(l.kind, l.langs[it.lang]) : '';
+    if (it) title.lang = it.lang; else title.removeAttribute('lang');
+    title.replaceChildren.apply(title, it ? it.text.map(function (s) { var n = document.createElement('span'); n.textContent = s + ' '; return n; }) : [l.none]);
+    document.title = 'Festina Lente — ' + title.textContent.trim();
+    if (!it) return;
+    var c = FLProverbia.COLLECTIONS[it.lang], head = it.lang === 'de' && it.entry.replace(/ \d+$/, ''), n = (it.entry.match(/\d+$/) || [''])[0];
+    var row = function (name, value, lang, href) {
+      var d = document.createElement('div'), t = document.createElement('dt'), v = document.createElement('dd'), x = v;
+      if (href) { x = document.createElement('a'); x.href = href; x.rel = 'external noreferrer'; v.append(x); }
+      t.textContent = name; x.textContent = value; if (lang) v.lang = lang; d.append(t, v); box.append(d);
+    };
+    row(l.book, c.title, it.lang); row(l.by, c.by, it.lang); row(l.edition, c.edition, it.lang);
+    row(l.where, [head && put(l.head, head), n && put(l.entry, n), put(it.lang === 'de' ? l.column : l.page, it.page)].filter(Boolean).join(', ') + (it.counted ? '. ' + l.counted : ''));
+    if (it.variant) row(l.variant, it.variant, it.lang);
+    row(l.themes, it.themes.map(function (k) { return l.t[k]; }).join(', '));
+    row(l.rights, l.pd + ' ' + (l.spell[it.lang] || l.spelling));
+    row(l.scan, 'archive.org', '', it.src);
+  });
+  var back = document.getElementById('back');
+  // Back behaves like the browser's Back button when the list lies before this entry in the same tab (no new history entry).
+  // Which of the two ways is right is decided when the page opens and kept in its history entry, never by waiting: a slow list is not a missing one.
+  // The number says how many steps back the list is: 1, and one more after each link inside this page. The list may be open as demo/ or demo/index.html.
+  var page = function (u) { u = new URL(u, location.href); return u.origin + u.pathname.replace(/index\.html$/, ''); };
+  var noted = function () { return (history.state || {}).toList; }, note = function () { try { history.replaceState({ toList: steps }, ''); } catch (e) { /* the link still works */ } };
+  var steps = noted();
+  if (steps === undefined) { steps = history.length > 1 && document.referrer && page(document.referrer) === page(back.href) ? 1 : 0; note(); }
+  window.addEventListener('hashchange', function () { if (noted() !== undefined) steps = noted(); else { if (steps) steps++; note(); } });
+  back.addEventListener('click', function (e) {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || !steps) return;
+    e.preventDefault(); history.go(-steps);
+  });
+})();
+</script>
+</body>
+</html>

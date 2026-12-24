@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you mention this software, please cite it as below."
+type: software
+title: "Festina Lente"
+abstract: "A lightweight, dependency-free JavaScript component that lets readers choose how much content to reveal and at what pace."
+version: 0.1.0
+license: MIT
+url: "https://festina-lente.kabai.name/"
+repository-code: "https://github.com/zolikabai/festina-lente"
+authors:
+  - family-names: Kabai
+    given-names: Zoltán
+keywords: [javascript, load-more, infinite-scroll, progressive-enhancement, accessibility]

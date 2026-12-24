@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Festina Lente — adding it to a website</title>
+<meta name="description" content="Two files, no dependencies: how to add the turtle and the rabbit to a long list on your website.">
+<link rel="canonical" href="https://festina-lente.kabai.name/docs/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Festina Lente">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://festina-lente.kabai.name/docs/">
+<meta property="og:title" content="Festina Lente — adding it to a website">
+<meta property="og:description" content="Two files, no dependencies: how to add the turtle and the rabbit to a long list on your website.">
+<meta property="og:image" content="https://festina-lente.kabai.name/site/share.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A winter road at dusk with a turtle and a rabbit. Festina Lente. Csak lassan, csendesen. A Christmas gift from BTerra.org.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%232f5d46'/%3E%3Cpath d='M9 19c2-6 12-6 14 0' stroke='%23f6efe2' stroke-width='2.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="../site/icon-180.png">
+<script>try{var t=localStorage.getItem('festina-demo.theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;if(localStorage.getItem('festina-demo.flags')==='off')document.documentElement.dataset.flags='off';}catch(e){}</script>
+<link rel="stylesheet" href="../demo/demo.css">
+<link rel="stylesheet" href="../site/site.css">
+</head>
+<body class="site text-page" data-title="docsTitle">
+<a class="skip" href="#main" data-t="skip">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="brand" href="../index.html" aria-label="Festina Lente"><span aria-hidden="true">🐢🐇</span><span class="brand-name">Festina Lente</span></a>
+    <nav class="site-nav" data-t-label="nav" aria-label="Pages">
+      <a href="../demo/index.html" data-t="navDemo">Demo</a><a href="../playground/index.html" data-t="navGround">Playground</a><a href="../docs/index.html" aria-current="page" data-t="navDocs">Docs</a><a href="../about/index.html" data-t="navAbout">About</a>
+    </nav>
+    <div class="tools">
+      <div class="langs" role="group" data-t-label="lang" aria-label="Language">
+        <button type="button" class="tool lang" data-lang="en" aria-label="English"><img class="flag" src="../site/flags/gb.svg" width="20" height="15" alt=""><span class="code">EN</span></button><button type="button" class="tool lang" data-lang="hu" aria-label="Magyar"><img class="flag" src="../site/flags/hu.svg" width="20" height="15" alt=""><span class="code">HU</span></button><button type="button" class="tool lang" data-lang="ro" aria-label="Română"><img class="flag" src="../site/flags/ro.svg" width="20" height="15" alt=""><span class="code">RO</span></button><button type="button" class="tool lang" data-lang="de" aria-label="Deutsch"><img class="flag" src="../site/flags/de.svg" width="20" height="15" alt=""><span class="code">DE</span></button>
+      </div>
+      <button type="button" class="tool" id="theme-btn"><span aria-hidden="true" class="pict" id="theme-pict">◐</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <noscript><div class="noscript"><p>EN: Please turn on JavaScript to see this page.</p><p lang="hu">HU: Az oldalhoz kapcsold be a JavaScriptet.</p><p lang="ro">RO: Activează JavaScript pentru a vedea pagina.</p><p lang="de">DE: Bitte aktiviere JavaScript für diese Seite.</p></div></noscript>
+  <h1 data-t="docsH">Adding it to a website</h1>
+  <p class="what-is" data-t="whatIs"></p>
+  <p data-t="docsLead"></p>
+  <p class="land-links"><a class="play-link" href="../downloads/festina-lente-0.1.0-core.zip" data-t="getCore">Download the component</a> <a class="quiet-link" href="https://github.com/zolikabai/festina-lente" data-t="gitHub">Source code on GitHub</a></p>
+  <p class="fine" data-t="getNote">Unpack it and open the README: two files are enough.</p>
+  <p data-t="docStatus"></p>
+
+  <h2 data-t="exStatic">Existing HTML</h2>
+  <p data-t="installNote"></p>
+<pre tabindex="0"><code>&lt;link rel="stylesheet" href="festina-lente.css"&gt;
+
+&lt;section data-festina-lente data-fl-modes="turtle rabbit"&gt;
+  &lt;ol data-fl-items&gt;
+    &lt;li&gt;…&lt;/li&gt;
+  &lt;/ol&gt;
+&lt;/section&gt;
+
+&lt;script src="festina-lente.js"&gt;&lt;/script&gt;</code></pre>
+  <p data-t="docsHide"></p>
+
+  <h2 data-t="exProvider">Loading on demand</h2>
+  <p data-t="docsProvider"></p>
+<pre tabindex="0"><code>&lt;div id="archive"&gt;&lt;ol data-fl-items&gt;&lt;/ol&gt;&lt;/div&gt;
+&lt;script src="festina-lente.js" data-fl-manual&gt;&lt;/script&gt;
+&lt;script&gt;
+  FestinaLente.create(document.querySelector('#archive'), {
+    modes: ['turtle', 'rabbit'],
+    provider: async ({ consumed, limit, signal }) =&gt; {
+      const r = await fetch(`/api/items?offset=${consumed}&amp;limit=${limit}`, { signal });
+      return r.json();   // { items: [...], total: 257 }
+    },
+    render(item) {
+      const li = document.createElement('li');
+      li.textContent = item.title;
+      return li;
+    }
+  });
+&lt;/script&gt;</code></pre>
+
+  <h2 data-t="toSettings">Settings</h2>
+  <p data-t="docsAttrs"></p>
+  <dl class="attrs">
+    <div><dt><code>data-fl-modes="turtle rabbit"</code></dt><dd data-t="aModes"></dd></div>
+    <div><dt><code>data-fl-step="12"</code></dt><dd data-t="step"></dd></div>
+    <div><dt><code>data-fl-initial="12"</code></dt><dd data-t="initial"></dd></div>
+    <div><dt><code>data-fl-max-batch="100"</code></dt><dd data-t="max"></dd></div>
+    <div><dt><code>data-fl-pause-after="4"</code></dt><dd data-t="aPause"></dd></div>
+    <div><dt><code>data-fl-collapse="false"</code></dt><dd data-t="aCollapse"></dd></div>
+    <div><dt><code>data-fl-id="archive"</code></dt><dd data-t="aId"></dd></div>
+    <div><dt><code>data-fl-progress="false"</code></dt><dd data-t="aNoBar"></dd></div>
+    <div><dt><code>data-fl-theme="modern"</code></dt><dd data-t="theme"></dd></div>
+    <div><dt><code>data-fl-scheme="dark"</code></dt><dd data-t="aDark"></dd></div>
+    <div><dt><code>data-fl-icons="mono"</code></dt><dd data-t="icons"></dd></div>
+    <div><dt><code>data-fl-button-class="btn"</code></dt><dd data-t="host"></dd></div>
+  </dl>
+
+  <h2 data-t="docsLookH">Themes and your own colours</h2>
+  <p data-t="docsLook"></p>
+<pre tabindex="0"><code>&lt;link rel="stylesheet" href="festina-lente.css"&gt;
+&lt;link rel="stylesheet" href="festina-themes.css"&gt;
+&lt;style&gt;
+  #archive { --fl-accent: #9b2c3a; --fl-radius: 8px; }
+&lt;/style&gt;
+
+&lt;section id="archive" data-festina-lente data-fl-theme="modern"&gt; … &lt;/section&gt;</code></pre>
+
+  <h2 data-t="docsJsH">Manual or automatic</h2>
+  <p data-t="docsJs"></p>
+<pre tabindex="0"><code>&lt;section data-festina-lente data-fl-modes="turtle"&gt;                 &lt;!-- small steps only --&gt;
+&lt;section data-festina-lente data-fl-modes="turtle rabbit"&gt;          &lt;!-- the original fable --&gt;
+&lt;section data-festina-lente data-fl-modes="turtle rabbit scroll"&gt;   &lt;!-- plus a button for automatic loading --&gt;</code></pre>
+<pre tabindex="0"><code>document.addEventListener('festina-lente:change', e =&gt; {
+  console.log(e.detail.shown, e.detail.total, e.detail.mode);
+});</code></pre>
+
+  <h2 id="paths" data-t="pathsH">Other paths worth exploring</h2>
+  <p data-t="pathsLead"></p>
+  <ul class="paths">
+    <li><a href="https://infinite-scroll.com/extras">Infinite Scroll</a> <span data-t="path1"></span></li>
+    <li><a href="https://infiniteajaxscroll.com/">Infinite Ajax Scroll</a> <span data-t="path2"></span></li>
+    <li><a href="https://inertiajs.com/infinite-scroll">Inertia.js</a> <span data-t="path3"></span></li>
+    <li><a href="https://codyhouse.co/ds/components/info/infinite-scroll">CodyHouse</a> <span data-t="path4"></span></li>
+    <li><a href="https://bestwebsoft.com/documentation/pagination/pagination-user-guide/">BestWebSoft Pagination</a> <span data-t="path5"></span></li>
+    <li><a href="https://www.skypack.dev/view/simple-load-more">Simple Load More</a> <span data-t="path6"></span></li>
+  </ul>
+  <p class="fine" data-t="pathsNote"></p>
+
+  <h2 data-t="examples">Examples</h2>
+  <p data-t="exLead"></p>
+  <ul class="ex-links">
+    <li><a href="../examples/minimal.html" data-t="exMin">The original fable</a></li>
+    <li><a href="../examples/portfolio.html" data-t="exPort">A small workshop</a></li>
+    <li><a href="../examples/complete.html" data-t="exFull">All three</a></li>
+  </ul>
+
+  <h2 data-t="docsA11yH">Accessibility</h2>
+  <p data-t="docsA11y"></p>
+  <h2 id="questions" data-t="faqH">Questions and answers</h2>
+  <h3 data-t="q1"></h3>
+  <p data-t="a1"></p>
+  <h3 data-t="q2"></h3>
+  <p data-t="a2"></p>
+  <h3 data-t="q3"></h3>
+  <p data-t="a3"></p>
+  <h3 data-t="q4"></h3>
+  <p data-t="a4"></p>
+  <h3 data-t="q5"></h3>
+  <p data-t="a5"></p>
+  <h3 data-t="q6"></h3>
+  <p data-t="a6"></p>
+  <h3 data-t="q7"></h3>
+  <p data-t="a7"></p>
+  <h3 data-t="q8"></h3>
+  <p data-t="a8"></p>
+  <h3 data-t="q9"></h3>
+  <p data-t="a9"></p>
+  <h3 data-t="q10"></h3>
+  <p data-t="a10"></p>
+  <h3 data-t="q11"></h3>
+  <p data-t="a11"></p>
+  <h3 data-t="q12"></h3>
+  <p data-t="a12"></p>
+
+  <h2 id="reference" data-t="refH">Complete reference</h2>
+  <p data-t="refLead"></p>
+  <ul class="ex-links">
+    <li><a href="../docs/CONFIGURATION.txt" data-t="refConf"></a></li>
+    <li><a href="../docs/THEMING.txt" data-t="refTheme"></a></li>
+    <li><a href="../docs/ACCESSIBILITY.txt" data-t="docsA11yH"></a></li>
+    <li><a href="../docs/PRIVACY.txt" data-t="refPriv"></a></li>
+    <li><a href="../docs/LIMITATIONS.txt" data-t="refLim"></a></li>
+  </ul>
+
+  <h2 id="workshop" data-t="workH">There is still room in the workshop.</h2>
+  <p data-t="workP"></p>
+  <p class="land-links"><a class="quiet-link" href="../CONTRIBUTING.txt" data-t="workLink">How to contribute</a></p>
+
+  <h2 data-t="hole">The rabbit hole</h2>
+  <p data-t="holeOwn"></p>
+  <p class="land-links"><a class="play-link" href="../playground/index.html" data-t="openPlay">Make it your own</a> <a class="quiet-link" href="../playground/index.html#rabbit-hole" data-t="openGames">Two small games</a></p>
+</main>
+
+<footer class="footer" id="footer">
+  <p class="motto-small" lang="hu" data-own="Csak lassan, csendesen.|Cătingan.">Csak lassan, csendesen.</p>
+  <p data-t="gift">A Christmas gift from BTerra.org · 2026</p>
+  <p data-t="footer">No tracking, no cookies, no external requests.</p>
+  <p class="foot-links"><a href="https://github.com/zolikabai/festina-lente" data-t="gitHub">Source code on GitHub</a> <a href="../about/index.html#licence" data-t="licH">Licence and sources</a></p>
+  <p data-t="version">Version 0.1.0</p>
+</footer>
+<script src="../src/festina-prefs.js"></script>
+<script src="../site/i18n.js"></script>
+<script src="../site/pages-text.js"></script>
+<script src="../site/paths.js"></script>
+<script src="../site/site.js"></script>
+<script>FLSite.start(function () {});</script>
+</body>
+</html>

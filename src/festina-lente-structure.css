@@ -1,0 +1,15 @@
+/*! Festina Lente v0.1.0 — structure only. Load this INSTEAD of festina-lente.css to draw everything yourself.
+ *  MIT License. Copyright (c) 2026 Zoltán Kabai. https://festina-lente.kabai.name/
+ *  Keeps hiding, screen-reader text, the progress geometry, touch size and a visible focus ring. No colours of its own. */
+.fl-ready .fl-hidden, .fl-bar[hidden], .fl-bar [hidden] { display: none !important; }
+.fl-sentinel { height: 1px; margin-top: -1px; pointer-events: none; }
+.fl-meter { position: relative; height: .3rem; }
+.fl-meter-loaded, .fl-meter-shown { position: absolute; inset: 0 auto 0 0; width: 0; }
+.fl-meter-shown { background: currentColor; }
+.fl-meter-pos { position: absolute; top: -.2rem; bottom: -.2rem; width: 2px; background: currentColor; }
+.fl-bar button { min-height: 2.75rem; min-width: 2.75rem; }
+.fl-bar :focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+.fl-sr {
+  position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0;
+  overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
+}

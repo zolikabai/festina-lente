@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Festina Lente — choose your own pace</title>
+<meta name="description" content="A small, dependency-free component that lets visitors choose the pace at which more content appears.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%232f5d46'/%3E%3Cpath d='M9 19c2-6 12-6 14 0' stroke='%23f6efe2' stroke-width='2.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('festina-demo.theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;var s=localStorage.getItem('festina-demo.size');if(s)document.documentElement.style.fontSize=(+s||100)+'%';}catch(e){}</script>
+<link rel="stylesheet" href="../../../src/festina-lente.css">
+<link rel="stylesheet" href="../../../src/festina-header.css">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip">Skip to content</a>
+
+<header class="masthead" id="masthead">
+  <div class="masthead-inner">
+    <a class="brand" href="../../../index.html" aria-label="Festina Lente"><span aria-hidden="true">🐢🐇</span><span class="brand-name">Festina Lente</span></a>
+    <nav class="tools" data-t-label="tools" aria-label="Page settings">
+      <div class="langs" role="group" data-t-label="lang" aria-label="Language">
+        <button type="button" class="tool lang" data-lang="en" aria-label="English"><span class="flag" aria-hidden="true">🇬🇧</span><span class="code">EN</span></button>
+        <button type="button" class="tool lang" data-lang="hu" aria-label="Magyar"><span class="flag" aria-hidden="true">🇭🇺</span><span class="code">HU</span></button>
+        <button type="button" class="tool lang" data-lang="ro" aria-label="Română"><span class="flag" aria-hidden="true">🇷🇴</span><span class="code">RO</span></button>
+        <button type="button" class="tool lang" data-lang="de" aria-label="Deutsch"><span class="flag" aria-hidden="true">🇩🇪</span><span class="code">DE</span></button>
+      </div>
+      <button type="button" class="tool" id="theme-btn"><span aria-hidden="true" class="pict" id="theme-pict">◐</span></button>
+      <button type="button" class="tool" id="size-btn"><span aria-hidden="true" class="pict">a<span class="big">A</span></span></button>
+      <div class="mode-switch" role="group" id="mode-group" aria-label="Loading mode">
+        <button type="button" class="tool mode" data-mode="manual" aria-pressed="true"><span aria-hidden="true">🐢🐇</span></button>
+        <button type="button" class="tool mode" data-mode="auto" aria-pressed="false"><span aria-hidden="true">📜</span></button>
+      </div>
+      <div class="settings">
+        <button type="button" class="tool" id="settings-btn" aria-expanded="false" aria-controls="settings-panel"><span aria-hidden="true" class="pict">⚙</span></button>
+        <div class="settings-panel" id="settings-panel" hidden>
+          <label class="check"><input type="checkbox" id="flags-cb"> <span data-t="flags">Show language flags</span></label>
+          <label class="check"><input type="checkbox" id="persist-cb"> <span data-t="persist">Remember settings in this browser</span></label>
+          <p class="note" id="settings-note" data-t="storageNote">Settings stay in this browser only. Nothing is sent anywhere.</p>
+          <p class="note" id="settings-default" data-t="allDefault">All settings are at their defaults.</p>
+        </div>
+      </div>
+      <button type="button" class="tool reset" id="reset-btn" hidden><span aria-hidden="true" class="pict">↺</span></button>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <nav class="page-nav" data-t-label="nav" aria-label="Pages">
+    <a href="../../../demo/index.html" aria-current="page" data-t="navDemo">Demo</a><a href="../../../playground/index.html" data-t="navGround">Playground</a><a href="../../../docs/index.html" data-t="navDocs">Docs</a><a href="../../../about/index.html" data-t="navAbout">About</a>
+  </nav>
+  <section class="hero" id="top">
+    <p class="motto" lang="hu">Csak lassan, csendesen.</p>
+    <h1>Festina Lente</h1>
+    <p class="tagline" data-t="tagline">Choose your own pace.</p>
+    <p class="quote" data-t="quote">The Internet learned how to scroll infinitely. We wanted to give people back the choice of pace.</p>
+    <ul class="metaphor">
+      <li><span class="m-pict" aria-hidden="true">🐢</span><strong>LENTE</strong> <span data-t="lenteHow">Small, predictable steps of twelve.</span></li>
+      <li><span class="m-pict" aria-hidden="true">🐇</span><strong>FESTINA</strong> <span data-t="festinaHow">Doubles what you already see.</span></li>
+      <li><span class="m-pict" aria-hidden="true">📜</span><strong>SCROLL</strong> <span data-t="scrollHow">Loads while you scroll, only when you choose it, and pauses so you can reach the end of the page.</span></li>
+    </ul>
+    <p><a class="play-link" href="../../../playground/index.html" data-t="play">Open the playground</a></p>
+    <noscript><div class="noscript"><p>EN: Please turn on JavaScript to see this page.</p><p lang="hu">HU: Az oldalhoz kapcsold be a JavaScriptet.</p><p lang="ro">RO: Activează JavaScript pentru a vedea pagina.</p><p lang="de">DE: Bitte aktiviere JavaScript für diese Seite.</p></div></noscript>
+  </section>
+
+  <section class="collection" id="chronicle" data-festina-lente data-fl-id="chronicle" aria-labelledby="chronicle-h">
+    <div class="collection-head">
+      <h2 id="chronicle-h" data-t="chronicle">Chronicle of quiet places</h2>
+      <p class="synthetic" data-t="chronicleNote">Synthetic, fictional entries — not historical facts.</p>
+    </div>
+    <ol class="chronicle" data-fl-items></ol>
+  </section>
+
+  <div class="pair">
+    <section class="collection" id="notes" data-festina-lente data-fl-id="notes" aria-labelledby="notes-h">
+      <div class="collection-head">
+        <h2 id="notes-h" data-t="notes">Quiet notes</h2>
+        <p class="synthetic" data-t="notesNote">A second, independent collection on the same page.</p>
+        <div class="columns" role="group" data-target="notes" data-t-label="columns" aria-label="Columns"></div>
+      </div>
+      <ul class="notes grid" data-fl-items></ul>
+    </section>
+  </div>
+
+  <section class="collection" id="sketches" data-festina-lente data-fl-id="sketches" aria-labelledby="sketches-h">
+    <div class="collection-head">
+      <h2 id="sketches-h" data-t="sketches">Sketchbook</h2>
+      <p class="synthetic" data-t="sketchesNote">Cards from an asynchronous provider with a simulated delay.</p>
+      <div class="columns" role="group" data-target="sketches" data-t-label="columns" aria-label="Columns"></div>
+      <label class="check small"><input type="checkbox" id="fail-cb"> <span data-t="fail">Simulate a loading failure</span></label>
+    </div>
+    <ul class="sketches grid" data-fl-items></ul>
+  </section>
+
+  <section class="integration" aria-labelledby="code-h">
+    <h2 id="code-h" data-t="code">Integration</h2>
+    <p data-t="codeNote">Two files, no build step, no dependencies:</p>
+<pre><code>&lt;link rel="stylesheet" href="festina-lente.css"&gt;
+&lt;script defer src="festina-lente.js"&gt;&lt;/script&gt;
+
+&lt;section data-festina-lente data-fl-step="12"&gt;
+  &lt;ol data-fl-items&gt;
+    &lt;li&gt;…&lt;/li&gt;   &lt;!-- all items stay in the HTML --&gt;
+  &lt;/ol&gt;
+&lt;/section&gt;</code></pre>
+    <p data-t="codeNote2">Or load items on demand:</p>
+<pre><code>FestinaLente.create(el, {
+  total: 257,
+  provider: async ({ offset, limit, signal }) =&gt;
+    (await fetch(`/api/items?offset=${offset}&amp;limit=${limit}`, { signal })).json(),
+  render: item =&gt; { const li = document.createElement('li'); li.textContent = item.title; return li; }
+});</code></pre>
+  </section>
+</main>
+
+<footer class="footer" id="footer">
+  <p><span aria-hidden="true">🐢 🐇 📜</span> <span data-t="footer">Festina lente: make haste slowly. No tracking, no cookies, no external requests.</span></p>
+  <p class="motto-small" lang="hu">Csak lassan, csendesen.</p>
+  <p data-t="preview">Early public preview</p>
+</footer>
+
+<script src="../../../src/festina-prefs.js"></script>
+<script src="../../../src/festina-header.js"></script>
+<script src="../../../src/festina-lente.js" data-fl-manual></script>
+<script src="data.js"></script>
+<script src="demo.js"></script>
+</body>
+</html>

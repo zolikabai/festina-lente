@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Festina Lente — all themes on one page</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../src/festina-lente.css">
+<link rel="stylesheet" href="../src/festina-themes.css">
+<style>
+  body { margin: 0; font: 1rem/1.5 system-ui, sans-serif; color: #222; background: #fff; }
+  .half { padding: 1.5rem max(1rem, calc(50vw - 34rem)); }
+  .dark { background: #171c1a; color: #eee; }
+  .grid { display: grid; gap: 2.2rem 2.5rem; grid-template-columns: repeat(auto-fit, minmax(min(19rem, 100%), 1fr)); }
+  h1, h2 { font-weight: 500; } h3 { margin: 0 0 .3rem; font-weight: 600; font-size: 1.05rem; }
+  ol { margin: 0; padding: 0; list-style: none; } li { display: inline-block; min-width: 2.4rem; }
+</style>
+</head>
+<body>
+<div class="half">
+  <p><a href="../index.html">Festina Lente</a></p>
+  <h1>Six themes, one component</h1>
+  <p>Every list below is independent. The theme is one attribute: <code>data-fl-theme="modern"</code>.</p>
+  <h2>On a light page</h2><div class="grid" id="light"></div>
+</div>
+<div class="half dark" data-fl-scheme="dark">
+  <h2>On a dark page</h2><p>One more attribute on the page or the list: <code>data-fl-scheme="dark"</code>.</p><div class="grid" id="dark"></div>
+</div>
+<script src="../src/festina-lente.js" data-fl-manual></script>
+<script>
+  for (const page of ['light', 'dark']) for (const theme of ['native', 'classic', 'editorial', 'modern', 'playful', 'contrast']) {
+    const s = document.createElement('section'); s.id = page + '-' + theme; s.dataset.flTheme = theme;
+    s.innerHTML = '<h3>' + theme + '</h3><ol data-fl-items>' + Array.from({ length: 90 }, (_, i) => '<li>' + (i + 1) + '</li>').join('') + '</ol>';
+    document.getElementById(page).append(s);
+    FestinaLente.create(s, { start: 24, restore: false });
+  }
+</script>
+</body>
+</html>

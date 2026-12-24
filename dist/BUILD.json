@@ -1,0 +1,41 @@
+{
+  "tool": "esbuild 0.25.12",
+  "options": {
+    "minify": true,
+    "target": "es2018",
+    "charset": "utf8",
+    "legalComments": "inline"
+  },
+  "gzip": "each file on its own, level 9",
+  "source": {
+    "src/festina-lente.js": "576eb69d0017807ffedc83c2e69320b02ef1d80aef43f1cf34dc8a013b504b34",
+    "src/festina-lente.css": "e12bbd407cd3b715d1d086b969d213ce001329a6e0fee535388695374aa95095"
+  },
+  "files": [
+    {
+      "file": "festina-lente.min.js",
+      "readable": 36893,
+      "readableGzip": 11649,
+      "minified": 23251,
+      "gzip": 8492,
+      "sha256": "32eeb083898c7c8fe084776f11ccb8c24d07d0006230d36f24c6288de8a8d1b6"
+    },
+    {
+      "file": "festina-lente.min.css",
+      "readable": 4412,
+      "readableGzip": 1490,
+      "minified": 3860,
+      "gzip": 1361,
+      "sha256": "06829cd1c6bfeea9adca588e586982ca90916faf10d490a9346901bccfe72a95"
+    }
+  ],
+  "total": {
+    "readable": 41305,
+    "readableGzip": 13139,
+    "minified": 27111,
+    "gzip": 9853
+  },
+  "totalKiB": 9.622,
+  "limit": 11468,
+  "under11_2KiB": true
+}

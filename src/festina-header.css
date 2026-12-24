@@ -1,0 +1,10 @@
+/*! FestinaHeader v0.1.0 — scoped styles (.fh-*). MIT License. Copyright (c) 2026 Zoltán Kabai. https://festina-lente.kabai.name/ */
+.fh-header {
+  position: sticky; top: 0; z-index: var(--fh-z, 50);
+  transition: transform var(--fh-duration, .25s) ease, box-shadow var(--fh-duration, .25s) ease;
+  will-change: transform;
+}
+.fh-header.fh-hidden { transform: translateY(calc(-100% - 6px)); box-shadow: none; }
+@media (prefers-reduced-motion: reduce) {
+  .fh-header { transition: none; }
+}

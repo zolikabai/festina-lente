@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Festina Lente — the playground</title>
+<meta name="description" content="Try Festina Lente in four different websites, change it, and take working code home.">
+<link rel="canonical" href="https://festina-lente.kabai.name/playground/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Festina Lente">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://festina-lente.kabai.name/playground/">
+<meta property="og:title" content="Festina Lente — the playground">
+<meta property="og:description" content="Try Festina Lente in four different websites, change it, and take working code home.">
+<meta property="og:image" content="https://festina-lente.kabai.name/site/share.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A winter road at dusk with a turtle and a rabbit. Festina Lente. Csak lassan, csendesen. A Christmas gift from BTerra.org.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%232f5d46'/%3E%3Cpath d='M9 19c2-6 12-6 14 0' stroke='%23f6efe2' stroke-width='2.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="../site/icon-180.png">
+<script>try{var t=localStorage.getItem('festina-demo.theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;if(localStorage.getItem('festina-demo.flags')==='off')document.documentElement.dataset.flags='off';}catch(e){}</script>
+<link rel="stylesheet" href="../src/festina-lente.css">
+<link rel="stylesheet" href="../src/festina-themes.css">
+<link rel="stylesheet" href="../src/festina-play.css">
+<link rel="stylesheet" href="../demo/demo.css">
+<link rel="stylesheet" href="../site/site.css">
+<link rel="stylesheet" href="playground.css">
+</head>
+<body class="site playground">
+<a class="skip" href="#preview" data-t="skip">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="brand" href="../index.html" aria-label="Festina Lente"><span aria-hidden="true">🐢🐇</span><span class="brand-name">Festina Lente</span></a>
+    <nav class="site-nav" data-t-label="nav" aria-label="Pages">
+      <a href="../demo/index.html" data-t="navDemo">Demo</a><a href="../playground/index.html" aria-current="page" data-t="navGround">Playground</a><a href="../docs/index.html" data-t="navDocs">Docs</a><a href="../about/index.html" data-t="navAbout">About</a>
+    </nav>
+    <div class="tools">
+      <div class="langs" role="group" data-t-label="lang" aria-label="Language">
+        <button type="button" class="tool lang" data-lang="en" aria-label="English"><img class="flag" src="../site/flags/gb.svg" width="20" height="15" alt=""><span class="code">EN</span></button><button type="button" class="tool lang" data-lang="hu" aria-label="Magyar"><img class="flag" src="../site/flags/hu.svg" width="20" height="15" alt=""><span class="code">HU</span></button><button type="button" class="tool lang" data-lang="ro" aria-label="Română"><img class="flag" src="../site/flags/ro.svg" width="20" height="15" alt=""><span class="code">RO</span></button><button type="button" class="tool lang" data-lang="de" aria-label="Deutsch"><img class="flag" src="../site/flags/de.svg" width="20" height="15" alt=""><span class="code">DE</span></button>
+      </div>
+      <button type="button" class="tool" id="theme-btn"><span aria-hidden="true" class="pict" id="theme-pict">◐</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="pg-intro">
+    <h1>Festina Lente</h1>
+    <p class="motto" lang="hu" data-own="Csak lassan, csendesen.|Cătingan.">Csak lassan, csendesen.</p>
+    <p class="pg-lead" data-t="lead">The same small component in four different websites.</p>
+    <noscript><div class="noscript"><p>EN: Please turn on JavaScript to see this page.</p><p lang="hu">HU: Az oldalhoz kapcsold be a JavaScriptet.</p><p lang="ro">RO: Activează JavaScript pentru a vedea pagina.</p><p lang="de">DE: Bitte aktiviere JavaScript für diese Seite.</p></div></noscript>
+  </section>
+
+  <nav class="pg-jump" data-t-label="title" aria-label="The playground">
+    <a href="#preview" data-t="toPreview">Preview</a><a href="#settings" data-t="toSettings">Settings</a><a href="#export" data-t="toCode">Code</a>
+  </nav>
+
+  <div class="pg-work">
+    <section class="pg-stage" id="preview" tabindex="-1" data-t-label="toPreview" aria-label="Preview">
+      <div class="seg pg-envs" id="envs" role="group" data-t-label="envs" aria-label="Example websites"></div>
+      <p class="pg-note" id="stage-note" role="status"></p>
+      <div class="frame" id="frame"></div>
+      <p class="pg-invented" data-t="invented">Invented content.</p>
+    </section>
+    <form class="pg-panel" id="settings" tabindex="-1" data-t-label="toSettings" aria-label="Settings"></form>
+  </div>
+
+  <section class="land-part" id="export" tabindex="-1" aria-labelledby="export-h">
+    <h2 id="export-h" data-t="code">Take it home</h2>
+    <p data-t="codeNote">The code follows your settings.</p>
+    <div class="pg-options" id="export-options"></div>
+    <div class="pg-code-bar">
+      <div class="seg" id="kinds" role="group" data-t-label="codeKind" aria-label="Part of the code">
+        <button type="button" data-kind="html" data-t="kHtml">Page</button><button type="button" data-kind="css" data-t="kCss">Your CSS</button><button type="button" data-kind="js" data-t="kJs">JavaScript</button><button type="button" data-kind="config" data-t="kConf">Settings</button>
+      </div>
+    </div>
+    <pre tabindex="0" data-t-label="toCode" aria-label="Code"><code id="code"></code></pre>
+    <p class="pg-hint" id="code-note"></p>
+    <div class="pg-code-bar">
+      <button type="button" class="pg-btn pg-main" id="copy-code" data-t="copy">Copy</button>
+      <!-- release-only -->
+      <button type="button" class="pg-btn" id="download" data-t="download">Download a working page</button>
+      <!-- /release-only -->
+      <button type="button" class="pg-btn" id="copy-link" data-t="copyLink">Copy a link to these settings</button>
+    </div>
+    <p class="pg-note" id="copied" role="status"></p>
+    <p class="pg-hint" data-t="docStatus">Free to use, change and share under the MIT licence.</p>
+    <p><a class="quiet-link" href="../docs/index.html#paths" data-t="pathsH">Other paths worth exploring</a></p>
+  </section>
+
+  <section class="land-part" id="rabbit-hole" aria-labelledby="hole-h">
+    <h2 id="hole-h" data-t="hole">The rabbit hole</h2>
+    <p class="land-quote" data-t="hole1">Speeding up takes one click. Slowing down sometimes takes a little more.</p>
+    <div class="games">
+      <div id="catch-the-rabbit"><h3 data-t="catch_">Catch the rabbit</h3><p data-t="catchNote">Two taps, then the turtle takes over.</p><button type="button" class="pg-btn pg-main" id="play-rabbit" data-t="playBtn">Play</button></div>
+      <div id="wait-for-the-turtle"><h3 data-t="wait_">Wait for the turtle</h3><p data-t="waitNote">Three seconds of nothing at all.</p><button type="button" class="pg-btn pg-main" id="play-turtle" data-t="playBtn">Play</button></div>
+    </div>
+    <label class="check"><input type="checkbox" id="invite"> <span data-t="invite">Invite me when I slow down in the preview</span></label>
+    <p data-t="hole2">Before adding this little game to your website, consider how often we make life unnecessarily complicated for the people who visit us.</p>
+    <p data-t="holeOwn">On your website the games stay off until you add them.</p>
+  </section>
+</main>
+
+<footer class="footer" id="footer">
+  <p class="motto-small" lang="hu" data-own="Csak lassan, csendesen.|Cătingan.">Csak lassan, csendesen.</p>
+  <p data-t="gift">A Christmas gift from BTerra.org · 2026</p>
+  <p data-t="footer">No tracking, no cookies, no external requests.</p>
+  <p class="foot-links"><a href="https://github.com/zolikabai/festina-lente" data-t="gitHub">Source code on GitHub</a> <a href="../about/index.html#licence" data-t="licH">Licence and sources</a></p>
+  <p data-t="version">Version 0.1.0</p>
+</footer>
+<script src="../src/festina-prefs.js"></script>
+<script src="../src/festina-lente.js" data-fl-manual></script>
+<script src="../src/festina-play.js"></script>
+<script src="../demo/data.js"></script>
+<script src="../site/i18n.js"></script>
+<script src="../site/site.js"></script>
+<script src="hosts.js"></script>
+<script src="export.js"></script>
+<script src="playground.js"></script>
+</body>
+</html>

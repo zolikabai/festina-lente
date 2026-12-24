@@ -1,0 +1,4345 @@
+{
+ "version": 1,
+ "note": "Proverbs of PROVERBIA. \"VERIFIED_ON_PAGE_IMAGE\" means: read by the AI assistant on the image of the printed page and compared with the machine-read text of the scan. No person has reviewed it yet.",
+ "accessed": "2026-12-24",
+ "kind": "TRADITIONAL_PROVERB",
+ "planned": {
+  "perLanguage": 366,
+  "all": 1464
+ },
+ "collections": {
+  "hu": {
+   "collector": "Erdélyi János",
+   "title": "Magyar közmondások könyve",
+   "edition": "Pest, 1851",
+   "year": 1851,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog",
+   "rights": "Published in 1851; the collector died in 1868.",
+   "evidence": "Internet Archive: possible-copyright-status NOT_IN_COPYRIGHT",
+   "copy": "Oxford University copy, digitised by Google",
+   "reading": "Abbreviations of older sources printed after an entry (for example KV., D., Sz.) and cross-references are left out. hu-231: the book prints the number 221 by mistake, between 230 and 232. hu-3393: the book gives three endings in braces; one of them is shown."
+  },
+  "ro": {
+   "collector": "Iuliu A. Zanne",
+   "title": "Proverbele Românilor",
+   "edition": "edițiune populară, Socec, București, 1907",
+   "year": 1907,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog",
+   "rights": "Published in 1907; Iuliu A. Zanne died in 1923 (year from general reference, to be confirmed by a person).",
+   "evidence": "Internet Archive: possible-copyright-status NOT_IN_COPYRIGHT",
+   "copy": "University of Michigan copy, digitised by Google",
+   "reading": "ş and ţ of the book are written ș and ț; everything else, also grave accents (povestì) and I without circumflex at the beginning, as printed. The popular edition was extracted from the collection of Zanne with his permission, as its title page says."
+  },
+  "en": {
+   "collector": "John Ray",
+   "title": "A Collection of English Proverbs",
+   "edition": "second edition, Cambridge, 1678",
+   "year": 1678,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed",
+   "rights": "Published in 1678; John Ray died in 1705.",
+   "evidence": "Internet Archive: Public Domain Mark 1.0",
+   "copy": "Second edition",
+   "reading": "Long ſ is written s; italics of the keyword are not shown; all other spelling as printed. The book does not number its proverbs, so the page is given."
+  },
+  "de": {
+   "collector": "Karl Friedrich Wilhelm Wander",
+   "title": "Deutsches Sprichwörter-Lexikon",
+   "edition": "Band 2, F. A. Brockhaus, Leipzig, 1870",
+   "year": 1870,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog",
+   "rights": "Published in 1870; the collector died in 1879.",
+   "evidence": "Internet Archive: possible-copyright-status NOT_IN_COPYRIGHT",
+   "copy": "Volume 2, “Gott” to “Lehren”, digitised by Google",
+   "reading": "Sources and foreign parallels printed after an entry are left out. The left edge of some columns is cut off in the scan: numbers marked “counted” follow from the neighbouring numbers; the words themselves are complete."
+  }
+ },
+ "entries": [
+  {
+   "id": "hu-4874",
+   "language": "hu",
+   "page": 257,
+   "entry": "4874",
+   "entryNumber": "PRINTED",
+   "scanPage": 267,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n267/mode/1up",
+   "themes": [
+    "travel",
+    "wisdom"
+   ],
+   "checksum": "247759090b093987a91352c976066fb9c61dd863f13962bbeb431f4d150cb569",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-235",
+   "language": "hu",
+   "page": 12,
+   "entry": "235",
+   "entryNumber": "PRINTED",
+   "scanPage": 22,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n22/mode/1up",
+   "themes": [
+    "work",
+    "wisdom"
+   ],
+   "checksum": "c30a1dfad9f4117308ad81d50e440c64cdcc6b0ffc1cccda9450787e4e4e7a59",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-231",
+   "language": "hu",
+   "page": 12,
+   "entry": "231",
+   "entryNumber": "PRINTED",
+   "scanPage": 22,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n22/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "94cc84d58541f99cc1dcf4e5fa0bb034ba52e114e43305962b5dbba44d915763",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-234",
+   "language": "hu",
+   "page": 12,
+   "entry": "234",
+   "entryNumber": "PRINTED",
+   "scanPage": 22,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n22/mode/1up",
+   "themes": [
+    "work",
+    "wisdom"
+   ],
+   "checksum": "32bd22361dbb2ce75e3f183bd3ea0b412676001fb02c346d02f8df80af7de5cb",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "2 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-650",
+   "language": "hu",
+   "page": 32,
+   "entry": "650",
+   "entryNumber": "PRINTED",
+   "scanPage": 42,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n42/mode/1up",
+   "themes": [
+    "relationships"
+   ],
+   "checksum": "9126c5efba3a187a0522a965ac749c43e5ab7c7e748d4ed97c7ed4840e5916a7",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-654",
+   "language": "hu",
+   "page": 32,
+   "entry": "654",
+   "entryNumber": "PRINTED",
+   "scanPage": 42,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n42/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "0dcf14c48204ad8f6f16a5605a784dca8aa5113333029be205113716a511f56e",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-659",
+   "language": "hu",
+   "page": 32,
+   "entry": "659",
+   "entryNumber": "PRINTED",
+   "scanPage": 42,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n42/mode/1up",
+   "themes": [
+    "community",
+    "wisdom"
+   ],
+   "checksum": "5aac515fee138001b2b34ddede76f58b08cdccc680034299b102274968118eab",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-612",
+   "language": "hu",
+   "page": 30,
+   "entry": "612",
+   "entryNumber": "PRINTED",
+   "scanPage": 40,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n40/mode/1up",
+   "themes": [
+    "relationships"
+   ],
+   "checksum": "554fdcbde55139720cda66ab4004093620ed5ddb2195afce36a9b96c400fba58",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-1009",
+   "language": "hu",
+   "page": 47,
+   "entry": "1009",
+   "entryNumber": "PRINTED",
+   "scanPage": 57,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n57/mode/1up",
+   "themes": [
+    "work",
+    "wisdom"
+   ],
+   "checksum": "5b30f8f6f9349a28897f22122f54b593ad2e713f454cd6c992c3532d2d40d456",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "13 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-1018",
+   "language": "hu",
+   "page": 47,
+   "entry": "1018",
+   "entryNumber": "PRINTED",
+   "scanPage": 57,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n57/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "4ae4ae85ae01930226c8229928cec219e668a7bc2adfef0076070ee0bfa082d8",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-1387",
+   "language": "hu",
+   "page": 65,
+   "entry": "1387",
+   "entryNumber": "PRINTED",
+   "scanPage": 75,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n75/mode/1up",
+   "themes": [
+    "learning",
+    "wisdom"
+   ],
+   "checksum": "9a569d844160f18d9a63f3c179dc05a117aa8d2086b97df5e7d8958ee1456437",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-1390",
+   "language": "hu",
+   "page": 65,
+   "entry": "1390",
+   "entryNumber": "PRINTED",
+   "scanPage": 75,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n75/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "73b00ca184980d342d6e80bf40692c4adc7908c6729334fb4c6fc90d4a3a2935",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "5 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-2314",
+   "language": "hu",
+   "page": 116,
+   "entry": "2314",
+   "entryNumber": "PRINTED",
+   "scanPage": 126,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n126/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "8d63d3f840e7cdc8fde89ff417e0774569264d760f2204039629155b2a4f5688",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-2304",
+   "language": "hu",
+   "page": 116,
+   "entry": "2304",
+   "entryNumber": "PRINTED",
+   "scanPage": 126,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n126/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "4a1bda11f5fee010ac2533e786d58f4d95e19c8356b0dc7ffd831665b3a8ee05",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-2653",
+   "language": "hu",
+   "page": 135,
+   "entry": "2653",
+   "entryNumber": "PRINTED",
+   "scanPage": 145,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n145/mode/1up",
+   "themes": [
+    "community"
+   ],
+   "checksum": "23e0873a2f62ddc8076f46b159c4d754d52675f9b13e18e2539cceab59d3577b",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-2655",
+   "language": "hu",
+   "page": 135,
+   "entry": "2655",
+   "entryNumber": "PRINTED",
+   "scanPage": 145,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n145/mode/1up",
+   "themes": [
+    "relationships",
+    "wisdom"
+   ],
+   "checksum": "b96d045f68f0eec2815c7cea4d90f128356f4ef2dd70b91fdcf6be3436eac919",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-2654",
+   "language": "hu",
+   "page": 135,
+   "entry": "2654",
+   "entryNumber": "PRINTED",
+   "scanPage": 145,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n145/mode/1up",
+   "themes": [
+    "community"
+   ],
+   "checksum": "3ea0dd78922062b8d5642fdd3ba6b4df2e5283d1b5054ef482fc0ffaf912c8e8",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-2658",
+   "language": "hu",
+   "page": 135,
+   "entry": "2658",
+   "entryNumber": "PRINTED",
+   "scanPage": 145,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n145/mode/1up",
+   "themes": [
+    "community"
+   ],
+   "checksum": "a4b3cbc2a923389c45a474321bec2c02db4073aa1538c0ec7a8329f3bb2c9eca",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-2868",
+   "language": "hu",
+   "page": 148,
+   "entry": "2868",
+   "entryNumber": "PRINTED",
+   "scanPage": 158,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n158/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "8ad29ac9b205a3960e5924ea84483c8fde6f82da6340e479eca427d5dee22724",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-2871",
+   "language": "hu",
+   "page": 148,
+   "entry": "2871",
+   "entryNumber": "PRINTED",
+   "scanPage": 158,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n158/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "b44d61034fbadd4b4e31b6ba5384d180348bba04d1d74316009189d2765bdd93",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "2 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3150",
+   "language": "hu",
+   "page": 165,
+   "entry": "3150",
+   "entryNumber": "PRINTED",
+   "scanPage": 175,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n175/mode/1up",
+   "themes": [
+    "travel"
+   ],
+   "checksum": "89f0f793de0dd708cb3970d01fd76d51558ee42e719c30edf2e6bc67bc3e08f0",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3158",
+   "language": "hu",
+   "page": 165,
+   "entry": "3158",
+   "entryNumber": "PRINTED",
+   "scanPage": 175,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n175/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "350146d5bc2d2e7833ede804f66a8114ba9cdbeda1714f55061328d26e4a91ca",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3154",
+   "language": "hu",
+   "page": 165,
+   "entry": "3154",
+   "entryNumber": "PRINTED",
+   "scanPage": 175,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n175/mode/1up",
+   "themes": [
+    "relationships"
+   ],
+   "checksum": "e239ddcb3eea703327a487740f62ae233ac16de441f4d37fba3c6bf21d1cf4ce",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "4 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3162",
+   "language": "hu",
+   "page": 165,
+   "entry": "3162",
+   "entryNumber": "PRINTED",
+   "scanPage": 175,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n175/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "ac0564c3362113229b4be306cfacbef26df82b2da23865f155a1c630f25412dc",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3164",
+   "language": "hu",
+   "page": 165,
+   "entry": "3164",
+   "entryNumber": "PRINTED",
+   "scanPage": 175,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n175/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "861240d64eab3dd41534a38c43dc21233bd79b12c04cf726a39b5eeb6c586af5",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3329",
+   "language": "hu",
+   "page": 174,
+   "entry": "3329",
+   "entryNumber": "PRINTED",
+   "scanPage": 184,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n184/mode/1up",
+   "themes": [
+    "relationships"
+   ],
+   "checksum": "d69bb5c13eeadc37f94b5d4c5270dadad3c2feb2a61a0a6f5f60f51fb218f457",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3334",
+   "language": "hu",
+   "page": 174,
+   "entry": "3334",
+   "entryNumber": "PRINTED",
+   "scanPage": 184,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n184/mode/1up",
+   "themes": [
+    "work",
+    "wisdom"
+   ],
+   "checksum": "2aa508c76de6a5fee2fa0acea2186539520b74d4bc94081af8778ab7d4deb820",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3335",
+   "language": "hu",
+   "page": 174,
+   "entry": "3335",
+   "entryNumber": "PRINTED",
+   "scanPage": 184,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n184/mode/1up",
+   "themes": [
+    "work",
+    "wisdom"
+   ],
+   "checksum": "0954182a7ec921d7d22c80979a564e0237bb3214b90e168505e7d440ecb480f0",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3336",
+   "language": "hu",
+   "page": 174,
+   "entry": "3336",
+   "entryNumber": "PRINTED",
+   "scanPage": 184,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n184/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "c79462f9ed2a882bdb6f05dde88054a6ad4734cf4272846abb8fb8839dc72861",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "2 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3337",
+   "language": "hu",
+   "page": 174,
+   "entry": "3337",
+   "entryNumber": "PRINTED",
+   "scanPage": 184,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n184/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "4e33fb666cde324037759082897fe4a90022422d5aa5f704bee2e0f780d3df2e",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3327",
+   "language": "hu",
+   "page": 174,
+   "entry": "3327",
+   "entryNumber": "PRINTED",
+   "scanPage": 184,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n184/mode/1up",
+   "themes": [
+    "work",
+    "nature"
+   ],
+   "checksum": "2b43fd19612b89ddf55f31b2da6ac706e15c23e9b76bf425e0d0b64b76a68a6a",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3339",
+   "language": "hu",
+   "page": 175,
+   "entry": "3339",
+   "entryNumber": "PRINTED",
+   "scanPage": 185,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n185/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "7fc1443534f9ffd19435580a1b33dd1873b5dcee060088ca1d0b99c0c5b5527d",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "9 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3341",
+   "language": "hu",
+   "page": 175,
+   "entry": "3341",
+   "entryNumber": "PRINTED",
+   "scanPage": 185,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n185/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "3b0761c729b4cf77fd34da45d33bd2514241bbb04c4bddec8b7cec2ce586987e",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3343",
+   "language": "hu",
+   "page": 175,
+   "entry": "3343",
+   "entryNumber": "PRINTED",
+   "scanPage": 185,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n185/mode/1up",
+   "themes": [
+    "relationships"
+   ],
+   "checksum": "b5b8a5553a6d3c8f2c28a777d0942399900618df5601f89086087bbed043b119",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3344",
+   "language": "hu",
+   "page": 175,
+   "entry": "3344",
+   "entryNumber": "PRINTED",
+   "scanPage": 185,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n185/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "a0072af49b4cc05efe2d2fa36b981be84eab6471ddea2c1085f50023b514e05c",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3345",
+   "language": "hu",
+   "page": 175,
+   "entry": "3345",
+   "entryNumber": "PRINTED",
+   "scanPage": 185,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n185/mode/1up",
+   "themes": [
+    "travel",
+    "work"
+   ],
+   "checksum": "c0265e917af62687f01b53bf5ce16afdaf2f6021e1f6b10cd1174a57cbb76885",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3346",
+   "language": "hu",
+   "page": 175,
+   "entry": "3346",
+   "entryNumber": "PRINTED",
+   "scanPage": 185,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n185/mode/1up",
+   "themes": [
+    "travel"
+   ],
+   "checksum": "4b210e6e6f7595f6adb9a173104cae7d3464309ff8fb1a316b61789af5596c1d",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3350",
+   "language": "hu",
+   "page": 175,
+   "entry": "3350",
+   "entryNumber": "PRINTED",
+   "scanPage": 185,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n185/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "023905c5e89bc92c7f549100161daa5cb7dea9884c5c7f5918c915db99892029",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3392",
+   "language": "hu",
+   "page": 177,
+   "entry": "3392",
+   "entryNumber": "PRINTED",
+   "scanPage": 187,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n187/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "f03b44f3b5733a2e5a8c35b341cd37db647ad37647757136b7eae086888b60ac",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "2 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3393",
+   "language": "hu",
+   "page": 177,
+   "entry": "3393",
+   "entryNumber": "PRINTED",
+   "scanPage": 187,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n187/mode/1up",
+   "themes": [
+    "nature",
+    "wisdom"
+   ],
+   "checksum": "4a20280f9a16ddf84ada4aaf763e837b76c3980359ed1b9ae3424416691581f5",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "17 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3396",
+   "language": "hu",
+   "page": 177,
+   "entry": "3396",
+   "entryNumber": "PRINTED",
+   "scanPage": 187,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n187/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "13de0a1e867aeab84dbf2dab1d942062334398e96b10a09249c05c8dc7dd68f6",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3401",
+   "language": "hu",
+   "page": 177,
+   "entry": "3401",
+   "entryNumber": "PRINTED",
+   "scanPage": 187,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n187/mode/1up",
+   "themes": [
+    "family",
+    "community"
+   ],
+   "checksum": "9eb4e6cc9bc826f36915b4f5dc52713a630042d76684cb2392ffd883fd871b72",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3623",
+   "language": "hu",
+   "page": 190,
+   "entry": "3623",
+   "entryNumber": "PRINTED",
+   "scanPage": 200,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n200/mode/1up",
+   "themes": [
+    "community"
+   ],
+   "checksum": "0bb3d23ee9759f09a41e45a1c1461073ff03821b0ef8c21e54a816cd3cccf47b",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "2 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3625",
+   "language": "hu",
+   "page": 190,
+   "entry": "3625",
+   "entryNumber": "PRINTED",
+   "scanPage": 200,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n200/mode/1up",
+   "themes": [
+    "community"
+   ],
+   "checksum": "be0e9d6e739653d62922fcaff9040bf92f88cbed2b57d7da66dd9a71a067e919",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3634",
+   "language": "hu",
+   "page": 190,
+   "entry": "3634",
+   "entryNumber": "PRINTED",
+   "scanPage": 200,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n200/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "126fd206112f25e568c551db4e362f4c46ad7fbfdd761d05123c03758afa05f9",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "4 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3632",
+   "language": "hu",
+   "page": 190,
+   "entry": "3632",
+   "entryNumber": "PRINTED",
+   "scanPage": 200,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n200/mode/1up",
+   "themes": [
+    "family"
+   ],
+   "checksum": "da179fb88728a11e23f45f73fa172f7f7f12878ea69c36672f89e4a0b6ca70b2",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "4 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3742",
+   "language": "hu",
+   "page": 196,
+   "entry": "3742",
+   "entryNumber": "PRINTED",
+   "scanPage": 206,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n206/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "6b26a2affa2f5e833185b227042249c2f83528f72d31f3634ddcea83b14bf340",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3745",
+   "language": "hu",
+   "page": 196,
+   "entry": "3745",
+   "entryNumber": "PRINTED",
+   "scanPage": 206,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n206/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "8cfb0d1dbf96ed235962aa56f8d225d937f9354c2c1b48e0b0f88c14ba6ff11d",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3747",
+   "language": "hu",
+   "page": 196,
+   "entry": "3747",
+   "entryNumber": "PRINTED",
+   "scanPage": 206,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n206/mode/1up",
+   "themes": [
+    "learning"
+   ],
+   "checksum": "2769e3cf342fb1536e86583b8b89e02d130faf095d49f0d8a11eb5679cff9355",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3749",
+   "language": "hu",
+   "page": 196,
+   "entry": "3749",
+   "entryNumber": "PRINTED",
+   "scanPage": 206,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n206/mode/1up",
+   "themes": [
+    "community"
+   ],
+   "checksum": "1075886b95f44f4f0f84155f956b0225b1c3e74bcc610cbf52c0c425474119fa",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3751",
+   "language": "hu",
+   "page": 196,
+   "entry": "3751",
+   "entryNumber": "PRINTED",
+   "scanPage": 206,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n206/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "c2914723a41e1b0fd65c58786aa8d5f722b023abd2bc4947b3c1aa5b59364c2c",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3752",
+   "language": "hu",
+   "page": 196,
+   "entry": "3752",
+   "entryNumber": "PRINTED",
+   "scanPage": 206,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n206/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "83a0ed2293cdbb1d6d336dbdb48e95e0fb5d3925894df692ad54596dd48dc395",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3757",
+   "language": "hu",
+   "page": 197,
+   "entry": "3757",
+   "entryNumber": "PRINTED",
+   "scanPage": 207,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n207/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "c6bca7e52ecc63b17c5addeb673955f8b022d9d4b33b72cdb9389f95c53fdd3c",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3759",
+   "language": "hu",
+   "page": 197,
+   "entry": "3759",
+   "entryNumber": "PRINTED",
+   "scanPage": 207,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n207/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "1dcacc43f0b88c486202a77520dade26f35e4d953f7a5def92e3b8df4ca69f36",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3769",
+   "language": "hu",
+   "page": 197,
+   "entry": "3769",
+   "entryNumber": "PRINTED",
+   "scanPage": 207,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n207/mode/1up",
+   "themes": [
+    "work",
+    "nature"
+   ],
+   "checksum": "916bc874a04efd99ab517f8c11514918b12cae23cc12fe66a02dce6935b2ea86",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3770",
+   "language": "hu",
+   "page": 197,
+   "entry": "3770",
+   "entryNumber": "PRINTED",
+   "scanPage": 207,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n207/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "3d0fd57dab1d441184be1c83e32089e9c7a6e9071f1b7465597a1fa41c77ea1f",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-3775",
+   "language": "hu",
+   "page": 197,
+   "entry": "3775",
+   "entryNumber": "PRINTED",
+   "scanPage": 207,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n207/mode/1up",
+   "themes": [
+    "learning"
+   ],
+   "checksum": "c1eb521c0f5a32a0f1270db264d3b6c46bd0774c985050b439139e5f104fff73",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-4845",
+   "language": "hu",
+   "page": 255,
+   "entry": "4845",
+   "entryNumber": "PRINTED",
+   "scanPage": 265,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n265/mode/1up",
+   "themes": [
+    "wisdom",
+    "nature"
+   ],
+   "checksum": "f434113a051e1092906f4d738c1c1cfd37ac936542fbe085601365b7996744a5",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "3 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-4888",
+   "language": "hu",
+   "page": 257,
+   "entry": "4888",
+   "entryNumber": "PRINTED",
+   "scanPage": 267,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n267/mode/1up",
+   "themes": [
+    "travel"
+   ],
+   "checksum": "892681f23248db2f9871e8cfaf396fe0ccd1f0a43dbeed08c38bf4c2843103d5",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "2 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-4890",
+   "language": "hu",
+   "page": 257,
+   "entry": "4890",
+   "entryNumber": "PRINTED",
+   "scanPage": 267,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n267/mode/1up",
+   "themes": [
+    "relationships"
+   ],
+   "checksum": "3b3ed0d7fb4581798f26419d71aea390b6adadabc38b615ab924a08bd8001f6f",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "2 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-5223",
+   "language": "hu",
+   "page": 275,
+   "entry": "5223",
+   "entryNumber": "PRINTED",
+   "scanPage": 285,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n285/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "a8080c3a7084dbb8957bd44c5aa699d8e156c9e0f307cc23582cfa87065c49b2",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-5225",
+   "language": "hu",
+   "page": 275,
+   "entry": "5225",
+   "entryNumber": "PRINTED",
+   "scanPage": 285,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n285/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "60e78cad505c2296a96e64cab48fb77a19be74d44cb01dfb8239f7efe431ec66",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-5231",
+   "language": "hu",
+   "page": 275,
+   "entry": "5231",
+   "entryNumber": "PRINTED",
+   "scanPage": 285,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n285/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "858f32910b43d8b466f078a2f053abba2c3ed332aa9c227bda50e19981e0f900",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "6 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-5236",
+   "language": "hu",
+   "page": 275,
+   "entry": "5236",
+   "entryNumber": "PRINTED",
+   "scanPage": 285,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n285/mode/1up",
+   "themes": [
+    "family",
+    "nature"
+   ],
+   "checksum": "f070a8304b8826e642e369dc3fcba29104401a22c8489e251711d201064d1d68",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-5419",
+   "language": "hu",
+   "page": 286,
+   "entry": "5419",
+   "entryNumber": "PRINTED",
+   "scanPage": 296,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n296/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "d3f6b5ed5627581bf76a5cad325e2b3bb615fc00ab044fd76476d810e8d58bcf",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "not found",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-5429",
+   "language": "hu",
+   "page": 286,
+   "entry": "5429",
+   "entryNumber": "PRINTED",
+   "scanPage": 296,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n296/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "86bb95e70a5b8c9a62e92162649cba32e2d42dc746f99325b74c0d00fa992296",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "2 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-5430",
+   "language": "hu",
+   "page": 286,
+   "entry": "5430",
+   "entryNumber": "PRINTED",
+   "scanPage": 296,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n296/mode/1up",
+   "themes": [
+    "learning"
+   ],
+   "checksum": "8efab1d26a56bb35d037e4b9852e8456b3b8099115413409411fd3c336cc77c8",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-5492",
+   "language": "hu",
+   "page": 289,
+   "entry": "5492",
+   "entryNumber": "PRINTED",
+   "scanPage": 299,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n299/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "4369e1a3d7cc3f4ad6196b949c83773a9c286828cef5f9d15752e860436d6eaa",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-5519",
+   "language": "hu",
+   "page": 291,
+   "entry": "5519",
+   "entryNumber": "PRINTED",
+   "scanPage": 301,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n301/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "1340562c90746417c7bf73fab95e97fbaaecce143b09cf55e38b06d821307572",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "2 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-5529",
+   "language": "hu",
+   "page": 291,
+   "entry": "5529",
+   "entryNumber": "PRINTED",
+   "scanPage": 301,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n301/mode/1up",
+   "themes": [
+    "relationships"
+   ],
+   "checksum": "29876f8ac9f97104e48e8a6562e9d849226990b9c406599f4b60d9a3e0b6e9ee",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "2 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-5531",
+   "language": "hu",
+   "page": 291,
+   "entry": "5531",
+   "entryNumber": "PRINTED",
+   "scanPage": 301,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n301/mode/1up",
+   "themes": [
+    "family",
+    "wisdom"
+   ],
+   "checksum": "2376fcbc246d27803e009288100871ac3f288725826c31138704893ab585a814",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "not found",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "hu-8152",
+   "language": "hu",
+   "page": 403,
+   "entry": "8152",
+   "entryNumber": "PRINTED",
+   "scanPage": 413,
+   "sourceUrl": "https://archive.org/details/magyarkzmondsok00erdgoog/page/n413/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "250dc97e00165de6b90585667bc012c7fad757f0e57939cb03e086033d38cb76",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-3629",
+   "language": "ro",
+   "page": 212,
+   "entry": "3629",
+   "entryNumber": "PRINTED",
+   "scanPage": 222,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n222/mode/1up",
+   "themes": [
+    "travel"
+   ],
+   "checksum": "48ff46866a580749da4f1f5ec113434457d4f2ad8f4f00c1f2c378117bd47563",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-11",
+   "language": "ro",
+   "page": 1,
+   "entry": "11",
+   "entryNumber": "PRINTED",
+   "scanPage": 11,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n11/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "021a01b432d5044132fcd45b540b6f8027e5fc3711e5dd8667c0fb8b8c4fe5af",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-4",
+   "language": "ro",
+   "page": 1,
+   "entry": "4",
+   "entryNumber": "PRINTED",
+   "scanPage": 11,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n11/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "279624af991272da45a48ddffb655d772ecd8d654462ef107c9ca13153ca9417",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-38",
+   "language": "ro",
+   "page": 3,
+   "entry": "38",
+   "entryNumber": "PRINTED",
+   "scanPage": 13,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n13/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "65c9bff87d084eb060c7d0b61f16e2bee2211f3f01e39b07cdc5faa6ee39a906",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-39",
+   "language": "ro",
+   "page": 3,
+   "entry": "39",
+   "entryNumber": "PRINTED",
+   "scanPage": 13,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n13/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "c6b52ca58b7fb618606c53e8d020f4f776f2969a1b75e36ae352d342e22a3cde",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-41",
+   "language": "ro",
+   "page": 3,
+   "entry": "41",
+   "entryNumber": "PRINTED",
+   "scanPage": 13,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n13/mode/1up",
+   "themes": [
+    "travel"
+   ],
+   "checksum": "e8e07f80af03e615808ab0f12951ee108fc33155c022182a43de353f1e9911ac",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-48",
+   "language": "ro",
+   "page": 3,
+   "entry": "48",
+   "entryNumber": "PRINTED",
+   "scanPage": 13,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n13/mode/1up",
+   "themes": [
+    "travel",
+    "nature"
+   ],
+   "checksum": "f56111a27399a2663d4539a8e13497fbee181b85ead7097d8677ebdf45dd2b42",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-57",
+   "language": "ro",
+   "page": 4,
+   "entry": "57",
+   "entryNumber": "PRINTED",
+   "scanPage": 14,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n14/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "1b409a62beda7be97139cb24757183be5b9060728cf4acee10de00e2b00a95a6",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-66",
+   "language": "ro",
+   "page": 4,
+   "entry": "66",
+   "entryNumber": "PRINTED",
+   "scanPage": 14,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n14/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "b2b03217af69af9e9d4f3fb12ed9340312e3939b34dfddae787dea2108b9e554",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-74",
+   "language": "ro",
+   "page": 4,
+   "entry": "74",
+   "entryNumber": "PRINTED",
+   "scanPage": 14,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n14/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "9713f00e49e9bef3a954151df7997665f9d1559615b30d05d5fa3f820168efeb",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-76",
+   "language": "ro",
+   "page": 4,
+   "entry": "76",
+   "entryNumber": "PRINTED",
+   "scanPage": 14,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n14/mode/1up",
+   "themes": [
+    "travel"
+   ],
+   "checksum": "19e44238f60fc2dc9d3cc55d1ce23b7781bd81726a1cfb7f18acccfd3feb1d1d",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-81",
+   "language": "ro",
+   "page": 5,
+   "entry": "81",
+   "entryNumber": "PRINTED",
+   "scanPage": 15,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n15/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "73c1d03b40b58fc181c0672af31f8f8ef2cfc1e173fb2e773d1eceb7ea8bec6a",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-82",
+   "language": "ro",
+   "page": 5,
+   "entry": "82",
+   "entryNumber": "PRINTED",
+   "scanPage": 15,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n15/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "b1641c0a0f36ec85f684f09b1e1b7f6037f3e62a916e6adae367854fcaa62e53",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-87",
+   "language": "ro",
+   "page": 5,
+   "entry": "87",
+   "entryNumber": "PRINTED",
+   "scanPage": 15,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n15/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "7a750e4b52779906dd4938721c3e3be49bf706bffae48bbd5ae7c73ed3d7ef33",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-92",
+   "language": "ro",
+   "page": 5,
+   "entry": "92",
+   "entryNumber": "PRINTED",
+   "scanPage": 15,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n15/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "b9c7559fb2fe2b72972000cbd91f92de7a9de236c86cea25f43cd89b3d03e332",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-94",
+   "language": "ro",
+   "page": 5,
+   "entry": "94",
+   "entryNumber": "PRINTED",
+   "scanPage": 15,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n15/mode/1up",
+   "themes": [
+    "nature",
+    "community"
+   ],
+   "checksum": "dc5c01847ad61f228b1954147d39da986bdc076eab1bde12097d6e1612b5b4be",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-98",
+   "language": "ro",
+   "page": 5,
+   "entry": "98",
+   "entryNumber": "PRINTED",
+   "scanPage": 15,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n15/mode/1up",
+   "themes": [
+    "work",
+    "nature"
+   ],
+   "checksum": "849c620c068a34c3d4b2c6695fa4056330d9cafeb50f18077ac51bd96cdb0fd0",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-100",
+   "language": "ro",
+   "page": 5,
+   "entry": "100",
+   "entryNumber": "PRINTED",
+   "scanPage": 15,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n15/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "66e93f772c038a590c24e88e4d0e6c8a5e8b223f5f046eaef73b4d4e1221af66",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "3 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-103",
+   "language": "ro",
+   "page": 6,
+   "entry": "103",
+   "entryNumber": "PRINTED",
+   "scanPage": 16,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n16/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "9f0fde5376f588be0d79e9d03c0f54f808218527cb44ef41545e7f470eaed0a4",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "2 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-118",
+   "language": "ro",
+   "page": 6,
+   "entry": "118",
+   "entryNumber": "PRINTED",
+   "scanPage": 16,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n16/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "e543cba215dae0546b2c2ed1b09b21157f88d5880c6de13073cedd0463043e75",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-121",
+   "language": "ro",
+   "page": 6,
+   "entry": "121",
+   "entryNumber": "PRINTED",
+   "scanPage": 16,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n16/mode/1up",
+   "themes": [
+    "nature",
+    "wisdom"
+   ],
+   "checksum": "9362274d5cf4a50cc71c8237ec1737a5e951df4244c15ded59659bdef63b2a10",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-123",
+   "language": "ro",
+   "page": 6,
+   "entry": "123",
+   "entryNumber": "PRINTED",
+   "scanPage": 16,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n16/mode/1up",
+   "themes": [
+    "learning",
+    "nature"
+   ],
+   "checksum": "bbc34194daf0078041b9056cd6cf95313f1e91dcb24943bc1781c40770d5457f",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-125",
+   "language": "ro",
+   "page": 6,
+   "entry": "125",
+   "entryNumber": "PRINTED",
+   "scanPage": 16,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n16/mode/1up",
+   "themes": [
+    "community"
+   ],
+   "checksum": "839ea1e9f1125fc3400b7ee84c280ac39d4e2bee57120e59b3cb5ceba19f5994",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-128",
+   "language": "ro",
+   "page": 6,
+   "entry": "128",
+   "entryNumber": "PRINTED",
+   "scanPage": 16,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n16/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "f193f42deb16da4939df699b2b4a213f0fc5c34866d0127a276ef5bc40abd600",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-166",
+   "language": "ro",
+   "page": 8,
+   "entry": "166",
+   "entryNumber": "PRINTED",
+   "scanPage": 18,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n18/mode/1up",
+   "themes": [
+    "travel",
+    "wisdom"
+   ],
+   "checksum": "e10f8308b384c7704285868d16df46a2bb4c95573bd1f8a8a1bd02ae184a0f73",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-167",
+   "language": "ro",
+   "page": 8,
+   "entry": "167",
+   "entryNumber": "PRINTED",
+   "scanPage": 18,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n18/mode/1up",
+   "themes": [
+    "travel"
+   ],
+   "checksum": "ed2c8c800886e07144d5767ccceec40ad25b16af6d27368f0cd2b036bd37b1ef",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-169",
+   "language": "ro",
+   "page": 8,
+   "entry": "169",
+   "entryNumber": "PRINTED",
+   "scanPage": 18,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n18/mode/1up",
+   "themes": [
+    "travel"
+   ],
+   "checksum": "78935fa29a472a4224623ab0d2e3069c10c19f5fec0562fef500233a75d824de",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-209",
+   "language": "ro",
+   "page": 10,
+   "entry": "209",
+   "entryNumber": "PRINTED",
+   "scanPage": 20,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n20/mode/1up",
+   "themes": [
+    "nature",
+    "community"
+   ],
+   "checksum": "876370593090402b3d69a8bb63a8be5815661d58058c36142bb4b1a09fdaca70",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-221",
+   "language": "ro",
+   "page": 10,
+   "entry": "221",
+   "entryNumber": "PRINTED",
+   "scanPage": 20,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n20/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "bea6cef092d5d4069f3fac18e1ccc0e6437aa834121a16ed1d2cc24e749d4399",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-222",
+   "language": "ro",
+   "page": 10,
+   "entry": "222",
+   "entryNumber": "PRINTED",
+   "scanPage": 20,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n20/mode/1up",
+   "themes": [
+    "relationships"
+   ],
+   "checksum": "6728edd858fdad8fd6b4935301ef989d9567466ba6bfa61d7c1bbc81e5affa7a",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-223",
+   "language": "ro",
+   "page": 10,
+   "entry": "223",
+   "entryNumber": "PRINTED",
+   "scanPage": 20,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n20/mode/1up",
+   "themes": [
+    "travel"
+   ],
+   "checksum": "e25118d29a5ba86d7d65ca7e607e068086819dff729215d6f7394ca42b7d96e9",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-230",
+   "language": "ro",
+   "page": 11,
+   "entry": "230",
+   "entryNumber": "PRINTED",
+   "scanPage": 21,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n21/mode/1up",
+   "themes": [
+    "travel"
+   ],
+   "checksum": "739aa8b7b9e8047c47decf7f8395d9a78a82691ca6611393ceda71502b56e23a",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-235",
+   "language": "ro",
+   "page": 11,
+   "entry": "235",
+   "entryNumber": "PRINTED",
+   "scanPage": 21,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n21/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "b62cd1fc9ad4097ccd46fe4a8a1c921846adef57b1b6d86e3997811ff57c03fc",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-237",
+   "language": "ro",
+   "page": 11,
+   "entry": "237",
+   "entryNumber": "PRINTED",
+   "scanPage": 21,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n21/mode/1up",
+   "themes": [
+    "relationships"
+   ],
+   "checksum": "db5821f8a3d881857848aabfd4b296ad0322d48eb4f1ab01aaa7a5a756f6c9c8",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-245",
+   "language": "ro",
+   "page": 11,
+   "entry": "245",
+   "entryNumber": "PRINTED",
+   "scanPage": 21,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n21/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "efcfef38ff455cef06f83f18b24aeeb1bcc5cf017bbf6a7f000887ab3fc11d4e",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-303",
+   "language": "ro",
+   "page": 14,
+   "entry": "303",
+   "entryNumber": "PRINTED",
+   "scanPage": 24,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n24/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "d23a9d46627d55449ac58d2809107578f5e5302709dc5e007aca5991bcab6a0e",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "5 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-304",
+   "language": "ro",
+   "page": 14,
+   "entry": "304",
+   "entryNumber": "PRINTED",
+   "scanPage": 24,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n24/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "f8ccfc40a5a1b321b9a257ce10d887ea3bab17ab2d1012e2dc34f51b4c4e3b90",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-406",
+   "language": "ro",
+   "page": 19,
+   "entry": "406",
+   "entryNumber": "PRINTED",
+   "scanPage": 29,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n29/mode/1up",
+   "themes": [
+    "learning"
+   ],
+   "checksum": "a8ced554912e04282789a1491ce01ba87eefeb37e3b38b7686f8ed381dad9aa4",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "3 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-411",
+   "language": "ro",
+   "page": 19,
+   "entry": "411",
+   "entryNumber": "PRINTED",
+   "scanPage": 29,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n29/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "01b3aa8e71c1922d2a24713cb1a36785e61aa456d115b125129557b1439787c0",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-419",
+   "language": "ro",
+   "page": 19,
+   "entry": "419",
+   "entryNumber": "PRINTED",
+   "scanPage": 29,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n29/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "684cb4b50d262f626cf4c1ce413c828b79d5f3216a5a19f3dbaab75c8695ceef",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-421",
+   "language": "ro",
+   "page": 19,
+   "entry": "421",
+   "entryNumber": "PRINTED",
+   "scanPage": 29,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n29/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "ecac4c7f56e0460d453bcf6013944929144cf65ed673d7ee5ed8bc2a4573db12",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-422",
+   "language": "ro",
+   "page": 19,
+   "entry": "422",
+   "entryNumber": "PRINTED",
+   "scanPage": 29,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n29/mode/1up",
+   "themes": [
+    "work",
+    "nature"
+   ],
+   "checksum": "2322da17a14b952913cab6d71a016067ee11eb8c68b6fb7055616115b15d73de",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-426",
+   "language": "ro",
+   "page": 19,
+   "entry": "426",
+   "entryNumber": "PRINTED",
+   "scanPage": 29,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n29/mode/1up",
+   "themes": [
+    "family",
+    "nature"
+   ],
+   "checksum": "311ccec653009640e0684771edb8401940412fbb536ac73c86a1f7f8237fd8a1",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-462",
+   "language": "ro",
+   "page": 22,
+   "entry": "462",
+   "entryNumber": "PRINTED",
+   "scanPage": 32,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n32/mode/1up",
+   "themes": [
+    "travel",
+    "work"
+   ],
+   "checksum": "c1e9c36720ec224151eb46bf0887383fe0e743a7701c0ff0adb9d5997c05d661",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-463",
+   "language": "ro",
+   "page": 22,
+   "entry": "463",
+   "entryNumber": "PRINTED",
+   "scanPage": 32,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n32/mode/1up",
+   "themes": [
+    "community"
+   ],
+   "checksum": "421d2547ae659424c2dc5d36887c29a1fdf0bc561140334540a6efdbfededd18",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-478",
+   "language": "ro",
+   "page": 22,
+   "entry": "478",
+   "entryNumber": "PRINTED",
+   "scanPage": 32,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n32/mode/1up",
+   "themes": [
+    "relationships"
+   ],
+   "checksum": "b655ca4f53920ca9941222371d303ed0788077219d68fe828cc72d9caef504f2",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-483",
+   "language": "ro",
+   "page": 22,
+   "entry": "483",
+   "entryNumber": "PRINTED",
+   "scanPage": 32,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n32/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "175fc2ffae2c5b266c6030778e305b366912ac57f501c73666fdb89cf9b39d63",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-632",
+   "language": "ro",
+   "page": 29,
+   "entry": "632",
+   "entryNumber": "PRINTED",
+   "scanPage": 39,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n39/mode/1up",
+   "themes": [
+    "family"
+   ],
+   "checksum": "7a31f9aed5ac86f583439c2d02bdc541a3bdb1e0e34aa647a63490187b72714f",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-634",
+   "language": "ro",
+   "page": 29,
+   "entry": "634",
+   "entryNumber": "PRINTED",
+   "scanPage": 39,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n39/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "8751999088b610686c589ef7fca8803e898db153cdb822a1c6cb61544204c49d",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-809",
+   "language": "ro",
+   "page": 38,
+   "entry": "809",
+   "entryNumber": "PRINTED",
+   "scanPage": 48,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n48/mode/1up",
+   "themes": [
+    "community"
+   ],
+   "checksum": "4fef6fee42eb754852cf8a68c8e0717ac721275197ffe605d12d38f68a62d183",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-813",
+   "language": "ro",
+   "page": 38,
+   "entry": "813",
+   "entryNumber": "PRINTED",
+   "scanPage": 48,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n48/mode/1up",
+   "themes": [
+    "relationships"
+   ],
+   "checksum": "7f657e965b3a961bc49572601c00a341a9cc1293ca1012f0b9ad8629c8ace12e",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-1063",
+   "language": "ro",
+   "page": 51,
+   "entry": "1063",
+   "entryNumber": "PRINTED",
+   "scanPage": 61,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n61/mode/1up",
+   "themes": [
+    "travel"
+   ],
+   "checksum": "2a5b7e539af8900436b4c0e8a75017b2bad0ff78b30fe3ed9415be7632ce0030",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-1067",
+   "language": "ro",
+   "page": 51,
+   "entry": "1067",
+   "entryNumber": "PRINTED",
+   "scanPage": 61,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n61/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "aa493397d4df367a2f73a22ace9ebbd410f52d6a4dd5c2c3d7cdde745fc1539d",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-1068",
+   "language": "ro",
+   "page": 51,
+   "entry": "1068",
+   "entryNumber": "PRINTED",
+   "scanPage": 61,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n61/mode/1up",
+   "themes": [
+    "learning"
+   ],
+   "checksum": "b378e60744227487a666645af055a006cf21bfd7debfeddf75c423317d45c55e",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-1069",
+   "language": "ro",
+   "page": 51,
+   "entry": "1069",
+   "entryNumber": "PRINTED",
+   "scanPage": 61,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n61/mode/1up",
+   "themes": [
+    "relationships"
+   ],
+   "checksum": "0e79b0460c8703be4ec43f08da8373aacc0b16ff7cae957e8012c4be7a5ae98a",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-1072",
+   "language": "ro",
+   "page": 51,
+   "entry": "1072",
+   "entryNumber": "PRINTED",
+   "scanPage": 61,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n61/mode/1up",
+   "themes": [
+    "learning"
+   ],
+   "checksum": "b7d5fb5d94bd8e8b5aecf36bbd24b50e5e859038930510db3d0e6d6f21ff27f2",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-1141",
+   "language": "ro",
+   "page": 56,
+   "entry": "1141",
+   "entryNumber": "PRINTED",
+   "scanPage": 66,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n66/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "693840e18fae43ed26f3441f5dbe22d78dabbebf04800d3d5173f8954fabec46",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-1143",
+   "language": "ro",
+   "page": 56,
+   "entry": "1143",
+   "entryNumber": "PRINTED",
+   "scanPage": 66,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n66/mode/1up",
+   "themes": [
+    "relationships"
+   ],
+   "checksum": "5432aff38e3946a8c2edd3c21db4ff5c11ea0331bc1e38d25bde74aad5d8cbe1",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-1148",
+   "language": "ro",
+   "page": 56,
+   "entry": "1148",
+   "entryNumber": "PRINTED",
+   "scanPage": 66,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n66/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "230b0bcac117a1a078eca4e9b3c4fe8d999b6b053098ac3cba58e317d5486da9",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "18 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-3348",
+   "language": "ro",
+   "page": 196,
+   "entry": "3348",
+   "entryNumber": "PRINTED",
+   "scanPage": 206,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n206/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "d7ce7e533e914cd5cb80837dbaf624f841e07afdffb40c12ffbf9a7fa636d36c",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-3350",
+   "language": "ro",
+   "page": 196,
+   "entry": "3350",
+   "entryNumber": "PRINTED",
+   "scanPage": 206,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n206/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "4607017d84177b77522110ab953d6a0fab4c4e41cd1fe8c4c080c2a7897909b2",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-3353",
+   "language": "ro",
+   "page": 196,
+   "entry": "3353",
+   "entryNumber": "PRINTED",
+   "scanPage": 206,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n206/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "5cc0925c3f64b40bacbe10eab6cb8a52cbeba49984a11e5bde603b5f21738260",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-3357",
+   "language": "ro",
+   "page": 196,
+   "entry": "3357",
+   "entryNumber": "PRINTED",
+   "scanPage": 206,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n206/mode/1up",
+   "themes": [
+    "community"
+   ],
+   "checksum": "0b2e05821bf4b7570323b6b9e76c3aa0fa7bc3642ba86bd76c52bc23ad32d71e",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-3361",
+   "language": "ro",
+   "page": 196,
+   "entry": "3361",
+   "entryNumber": "PRINTED",
+   "scanPage": 206,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n206/mode/1up",
+   "themes": [
+    "relationships"
+   ],
+   "checksum": "ee5cc376f1e65feec3c09d9a4989feb5f2779016e6ce9fe9a9d26eb23ac4c093",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-3363",
+   "language": "ro",
+   "page": 196,
+   "entry": "3363",
+   "entryNumber": "PRINTED",
+   "scanPage": 206,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n206/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "12dd1d59f2b139e9e08e1a505755726d569950318b7d9006698e19118e3068c4",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-3628",
+   "language": "ro",
+   "page": 212,
+   "entry": "3628",
+   "entryNumber": "PRINTED",
+   "scanPage": 222,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n222/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "4d4ddf586be846156a6379874f106bbab458a99d03488e08fdf2364df687f35a",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-3633",
+   "language": "ro",
+   "page": 212,
+   "entry": "3633",
+   "entryNumber": "PRINTED",
+   "scanPage": 222,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n222/mode/1up",
+   "themes": [
+    "relationships"
+   ],
+   "checksum": "9b758e452fa3ddf9b1638d9af066c34fabef0bba7576008c8bf3588d17f2f268",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-3635",
+   "language": "ro",
+   "page": 212,
+   "entry": "3635",
+   "entryNumber": "PRINTED",
+   "scanPage": 222,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n222/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "954e1c7d42f3cd541e29915b4764c821529632280e079c3634f60c519b60eb8c",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-3738",
+   "language": "ro",
+   "page": 218,
+   "entry": "3738",
+   "entryNumber": "PRINTED",
+   "scanPage": 228,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n228/mode/1up",
+   "themes": [
+    "family",
+    "community"
+   ],
+   "checksum": "d09b1a06fc9f82d9e418730d5f4ab7e18d42ac9ab83e6c18958da8a0149868d5",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-3743",
+   "language": "ro",
+   "page": 218,
+   "entry": "3743",
+   "entryNumber": "PRINTED",
+   "scanPage": 228,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n228/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "08a08692731eef3f7ca75df75cdfbe429d3a102cf471915667fd07ed4434cf86",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-3744",
+   "language": "ro",
+   "page": 218,
+   "entry": "3744",
+   "entryNumber": "PRINTED",
+   "scanPage": 228,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n228/mode/1up",
+   "themes": [
+    "learning"
+   ],
+   "checksum": "9cd143fd9382cc995b24d39e8db1d39f4056bb5a7b2ef1439c6019f7ae233b92",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "ro-3755",
+   "language": "ro",
+   "page": 218,
+   "entry": "3755",
+   "entryNumber": "PRINTED",
+   "scanPage": 228,
+   "sourceUrl": "https://archive.org/details/proverbeleromni00zanngoog/page/n228/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "997efb6017395ca1715c26c1836a9c0c614096b8e135455268cf73f2e8497664",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-fair-and-softly",
+   "language": "en",
+   "page": 135,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 150,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n150/mode/1up",
+   "themes": [
+    "travel",
+    "wisdom"
+   ],
+   "checksum": "a9735546b4b178d39ec2fc6dc0a0aca329b50dad2ea9fcfaad23ac84992acf0d",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "2 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-wind-in-the-east",
+   "language": "en",
+   "page": 45,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 60,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n60/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "ae6a99b7d5401f6037f6e2bd942e858214bce57f8f0efd6cb91e23dc23b3b1af",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "2 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-swarm-of-bees",
+   "language": "en",
+   "page": 45,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 60,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n60/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "be4be217e3c885b323feec27f4672f056ee52cec624752cf0148aa2b0e8a7d1c",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "6 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-cat-may-look",
+   "language": "en",
+   "page": 109,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 124,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n124/mode/1up",
+   "themes": [
+    "community"
+   ],
+   "checksum": "a0c26b6260de3a5421f53ed3269297a83213365912aff897b8506bf494ae0f53",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-cat-is-away",
+   "language": "en",
+   "page": 109,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 124,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n124/mode/1up",
+   "themes": [
+    "family"
+   ],
+   "checksum": "1b06075f820fe6587f6a4dc2a927a12779853f628f7d594421b8654362c783ec",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-candles-are-out",
+   "language": "en",
+   "page": 109,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 124,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n124/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "828dafb9e58fce58f5f2f042d80028b3f194aef2e81b14440ba246d014491bb7",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "2 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-change-of-pasture",
+   "language": "en",
+   "page": 111,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 126,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n126/mode/1up",
+   "themes": [
+    "travel",
+    "nature"
+   ],
+   "checksum": "fef5e21c138f1ab978a9c73c10e549c3f4da780b742093083bfd4c44d0a66308",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-charity-begins",
+   "language": "en",
+   "page": 111,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 126,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n126/mode/1up",
+   "themes": [
+    "family",
+    "relationships"
+   ],
+   "checksum": "8c987fb4a76390a7c838f421ee56ccee35a44f7fb7267bddd004d84b59a46bff",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-all-covet",
+   "language": "en",
+   "page": 117,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 132,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n132/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "7915df710dc9cb9c274f3e7a4ae2998cd1c2af9d951a4f947523147b471beb0b",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-good-counsell",
+   "language": "en",
+   "page": 117,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 132,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n132/mode/1up",
+   "themes": [
+    "learning"
+   ],
+   "checksum": "150ad36efbdba645077d9c901aeee135d9e99850b9a4f233c0b37569e4dc8445",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-count-not-your-chickens",
+   "language": "en",
+   "page": 117,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 132,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n132/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "c75c1538c55a4ad49f60b0dfb832c58623a4fe50d3b7ee6cc7006352c8cddd43",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "2 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-so-many-countreys",
+   "language": "en",
+   "page": 117,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 132,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n132/mode/1up",
+   "themes": [
+    "travel",
+    "community"
+   ],
+   "checksum": "23539c3d6f66ba9ee2ef449383299a51b5ec3c0bf93352bf4ea32894619a2133",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "3 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-far-from-court",
+   "language": "en",
+   "page": 117,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 132,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n132/mode/1up",
+   "themes": [
+    "community"
+   ],
+   "checksum": "c27d89b391c447fcc821435da5fe1906956cc7544fdb684f4633546c6ae0c854",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-early-sow",
+   "language": "en",
+   "page": 130,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 145,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n145/mode/1up",
+   "themes": [
+    "work",
+    "nature"
+   ],
+   "checksum": "abff5846c4103a14b7c52308638c7388a5dc4e95d9d2633732c44d68b5f5e352",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "4 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-early-pricks",
+   "language": "en",
+   "page": 130,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 145,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n145/mode/1up",
+   "themes": [
+    "learning",
+    "nature"
+   ],
+   "checksum": "80a9fd2b11f94d03c072e697d7ec92ea5e92fa85424fdb7d074bcce3e24d776f",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-early-bird",
+   "language": "en",
+   "page": 130,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 145,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n145/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "1ae05325ea093e9fad2d93f8617de042e4ac55daecbb3580eb74ec9fbcbda091",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-penny-worth-of-ease",
+   "language": "en",
+   "page": 130,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 145,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n145/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "2e17f9bf2b59ffeda5c450a3a241a86aa4ddb02029df273f3135700135aa5eaa",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-eat-your-cake",
+   "language": "en",
+   "page": 130,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 145,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n145/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "44048bcca20d1f9e2aeafb5bcc553033419c8206207cafd46123ae6f0f3ef0a2",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-empty-vessels",
+   "language": "en",
+   "page": 132,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 147,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n147/mode/1up",
+   "themes": [
+    "learning"
+   ],
+   "checksum": "edefa29adb6feb7b5dcb16609c0f3e20642214bcba35d6264f6bc8ffb727fd9e",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "6 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-empty-hands",
+   "language": "en",
+   "page": 132,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 147,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n147/mode/1up",
+   "themes": [
+    "work",
+    "nature"
+   ],
+   "checksum": "243d55df5ddd5c5dc51edcd681959837a653ad6499e957d3362d911cf32d9276",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-every-thing-hath-an-end",
+   "language": "en",
+   "page": 132,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 147,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n147/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "b21cd8acbe988c640243524946cfe5948a89b8816c2e17901484402f6875c1b3",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-all-is-well",
+   "language": "en",
+   "page": 132,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 147,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n147/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "d90a671448cf234adf6199a43747c14df4e89cf004ebfdc61bd53bb71a3336da",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-enough-is-as-good",
+   "language": "en",
+   "page": 132,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 147,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n147/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "efbd966d9dbe32694e07f57e6e4f3fd724072d750f7bb2736b31bfc04d856ef6",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "2 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-praise-a-fair-day",
+   "language": "en",
+   "page": 135,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 150,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n150/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "09cd299434ea421fb932bfa181e9139c793289f3567135a483b51654fa61c526",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "15 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-fairest-silk",
+   "language": "en",
+   "page": 135,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 150,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n150/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "32a40b987689a09021e999fa2e0385b8513c89910bb4cb7e06e0e70b23245064",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "not found",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-hold-his-tongue",
+   "language": "en",
+   "page": 155,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 170,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n170/mode/1up",
+   "themes": [
+    "relationships"
+   ],
+   "checksum": "68206f9e43962a81814cff18a6c110b9a19ad267ec63786976ae4100761b2cf7",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-home-is-home",
+   "language": "en",
+   "page": 155,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 170,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n170/mode/1up",
+   "themes": [
+    "family"
+   ],
+   "checksum": "77577fc7836f1a40a271562f011edfbdf0096496f5f79dd54243d0ae940a1210",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-honest-mans-word",
+   "language": "en",
+   "page": 155,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 170,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n170/mode/1up",
+   "themes": [
+    "relationships"
+   ],
+   "checksum": "eb7e7df8a0fb0339f768c4898df760049d56f5bd677abc35e857cdda3e8a9d8a",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "4 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-honey-tongue",
+   "language": "en",
+   "page": 155,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 170,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n170/mode/1up",
+   "themes": [
+    "relationships"
+   ],
+   "checksum": "28bd4b8d0f80edfa6320f9878b5b141a3cf50e2c07e185c73b761000512441a3",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-honours-change",
+   "language": "en",
+   "page": 155,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 170,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n170/mode/1up",
+   "themes": [
+    "community"
+   ],
+   "checksum": "13a5d803a75b65960ad6c3ed8ab917d5c3a37454018b07862cb9e8035c0488c0",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-house-burns",
+   "language": "en",
+   "page": 159,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 174,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n174/mode/1up",
+   "themes": [
+    "family"
+   ],
+   "checksum": "959eefd7ee4990e7e04289664df3587900e02decd9f1d843510d3d092e6b1414",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "4 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-house-ridge",
+   "language": "en",
+   "page": 159,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 174,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n174/mode/1up",
+   "themes": [
+    "family"
+   ],
+   "checksum": "511a4ef269e738a5e316811c3d7e4fc80dfc8591954e900645f19b95214bcb83",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "4 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-huge-winds",
+   "language": "en",
+   "page": 159,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 174,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n174/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "9d8f718389f9734da4bfe9f0d8bb2e2839babf937d90900cf4a14f92f7f5dc46",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-best-sawce",
+   "language": "en",
+   "page": 159,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 174,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n174/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "8d0a4ba25cda5bd1e92a261ecfd0b463a382713ff63637c9a9473c3ff9b0617e",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "not found",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-stone-walls",
+   "language": "en",
+   "page": 159,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 174,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n174/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "9f35ae5af7d6bfe7f37ebf9f074cf64ea6cec859a4a5b705eaf50b6fc22c4e0b",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-hunger-in-frost",
+   "language": "en",
+   "page": 159,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 174,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n174/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "0ce9fd845863bd8ee2d028eec11dd94b1712cd2fb4ed943be5544ab1e7a49bc2",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "3 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-many-hands",
+   "language": "en",
+   "page": 173,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 188,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n188/mode/1up",
+   "themes": [
+    "work",
+    "community"
+   ],
+   "checksum": "132251fa7d42ae59828c094cc36b3883d24ede64926730b50cd7cbe40b178ffe",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-many-sands",
+   "language": "en",
+   "page": 173,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 188,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n188/mode/1up",
+   "themes": [
+    "travel",
+    "nature"
+   ],
+   "checksum": "0a6b40e6802f19d74547480212a64afe332336a40872d2baac4f2732e220e005",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "11 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-so-many-minds",
+   "language": "en",
+   "page": 173,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 188,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n188/mode/1up",
+   "themes": [
+    "community"
+   ],
+   "checksum": "a40bbba7e7d656348df89bc0338ebd94db8073e7af0c3abe26189e1f383faf20",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-forsake-not-the-market",
+   "language": "en",
+   "page": 173,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 188,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n188/mode/1up",
+   "themes": [
+    "work",
+    "community"
+   ],
+   "checksum": "f7ae6e0834129bb9f3cd0f586d2c32a05a26236dcca74c0317cb59b5a5adcfee",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "not found",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-masters-eye",
+   "language": "en",
+   "page": 173,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 188,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n188/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "b6816c3a0ee96ffd12bba072f8b39ecb59904190a1dc32721be738364396d6fe",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "not found",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-empty-purse",
+   "language": "en",
+   "page": 194,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 209,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n209/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "d50062e7860bcbd81bb0214cb191d0a1ec8a784ac1c305dffb39d06ef2b99c6d",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "2 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-quick-at-meat",
+   "language": "en",
+   "page": 194,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 209,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n209/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "b3472789811b4d5491126b82dfe33f994a7342a7c3dcbcbaada0f47ec81076e4",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "13 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-quietness",
+   "language": "en",
+   "page": 194,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 209,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n209/mode/1up",
+   "themes": [
+    "relationships"
+   ],
+   "checksum": "03a1d946ea52606e047cceb48cd8cc664ca800c7e0759d13b52efc4c172c8774",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-small-rain",
+   "language": "en",
+   "page": 194,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 209,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n209/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "ed2cad80178eecc4fe35bce5a9eac04f1980cdc85f992f6a36d2f086d6a3818f",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "4 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-after-rain",
+   "language": "en",
+   "page": 194,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 209,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n209/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "c12a327d0d5561b2a7c60b85cbdc18f3d519f4156306948e97036cdcd53bbd55",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-rolling-stone",
+   "language": "en",
+   "page": 197,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 212,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n212/mode/1up",
+   "themes": [
+    "travel",
+    "nature"
+   ],
+   "checksum": "4f73d0d6a45ef8b201707281cb421ee90413d4c1a5ca846babf502a4bb202de8",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "not found",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-rome-was-not-built",
+   "language": "en",
+   "page": 197,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 212,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n212/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "dd330cf6e476e899dfecbfdab7f3a6f1ac8585378e0c20bb9d6b0b4d26a04447",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "3 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-no-rose",
+   "language": "en",
+   "page": 197,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 212,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n212/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "288e2ae6968b30cb137a13b92ab9cd30fb118141a3678d3c7bfc2de3069f0039",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "2 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-runs-fastest",
+   "language": "en",
+   "page": 197,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 212,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n212/mode/1up",
+   "themes": [
+    "travel"
+   ],
+   "checksum": "86e4ff881ac8276e334fd4f56a8c06606c337f1555ff205b48f54894d6757d56",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "18 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-cannot-goe",
+   "language": "en",
+   "page": 197,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 212,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n212/mode/1up",
+   "themes": [
+    "travel",
+    "learning"
+   ],
+   "checksum": "433cbaf5761a563018e79f4a1a614bd198b7b5c2f6ddfaee27f983a24eec58a1",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "3 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-general-rule",
+   "language": "en",
+   "page": 197,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 212,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n212/mode/1up",
+   "themes": [
+    "learning"
+   ],
+   "checksum": "704d8028d558cc0e8ed20563a19b71be8fa526842f7c79007fc3b4ec2996a50a",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-right-horse",
+   "language": "en",
+   "page": 198,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 213,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n213/mode/1up",
+   "themes": [
+    "travel",
+    "work"
+   ],
+   "checksum": "c962d8ff2c0f7c712a6222e127f8360045a1b5cb47a67fb4e588b7e4ebd37d58",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "not found",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-sadness-and-gladness",
+   "language": "en",
+   "page": 198,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 213,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n213/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "79537aa773fa774024f5a47a1fc6868c643126910ea800854a35273cc614dbd6",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "7 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-egg-shell",
+   "language": "en",
+   "page": 198,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 213,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n213/mode/1up",
+   "themes": [
+    "travel"
+   ],
+   "checksum": "4c918fdaad46f6ba6ad293282b2d50cdb68070e4751d09dcbdaabc6035eae37d",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "not found",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "en-salve-for-every-sore",
+   "language": "en",
+   "page": 198,
+   "entry": null,
+   "entryNumber": "NONE_IN_BOOK",
+   "scanPage": 213,
+   "sourceUrl": "https://archive.org/details/rayenglishproverbs2ed/page/n213/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "4711fddf59237cb336c362c8583e2c936ecffeef0530f564ad312db5c029eac8",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "3 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-langsam-12",
+   "language": "de",
+   "column": 1788,
+   "entry": "Langsam 12",
+   "entryNumber": "PRINTED",
+   "scanPage": 908,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n908/mode/1up",
+   "themes": [
+    "travel"
+   ],
+   "checksum": "e69e3729bbb7f93c5f7f558585befa901dbb59b000102ed5b182161f4471c810",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-langsam-10",
+   "language": "de",
+   "column": 1788,
+   "entry": "Langsam 10",
+   "entryNumber": "PRINTED",
+   "scanPage": 908,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n908/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "48e95f05821ba044546b4d17088f6051424f5b3ce268c35f55d8d7b4946df28c",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-langsam-2",
+   "language": "de",
+   "column": 1787,
+   "entry": "Langsam 2",
+   "entryNumber": "PRINTED",
+   "scanPage": 908,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n908/mode/1up",
+   "themes": [
+    "travel"
+   ],
+   "checksum": "a76fd47f36bba88fe1c34902141387ebc04446881f5bf051bf42cbd521c29e58",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-langsam-18",
+   "language": "de",
+   "column": 1788,
+   "entry": "Langsam 18",
+   "entryNumber": "PRINTED",
+   "scanPage": 908,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n908/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "0f67753ff8c977c532e58a34ce8d312924fe5668397c4e129389db9561b43dda",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-langeweile-5",
+   "language": "de",
+   "column": 1787,
+   "entry": "Langeweile 5",
+   "entryNumber": "PRINTED",
+   "scanPage": 908,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n908/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "b7e5ba959a714e476f6f3aaf6d656bc45d1a993b1067d67c62c06b302f4982fd",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-gut-adj-205",
+   "language": "de",
+   "column": 181,
+   "entry": "Gut (Adj.) 205",
+   "entryNumber": "COUNTED",
+   "scanPage": 113,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n113/mode/1up",
+   "themes": [
+    "travel"
+   ],
+   "checksum": "9d267c83bac2e3ede1becb8f75dfd12d43cba9fa2e4425ff12ebd46f8ff9d8b3",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "3 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-gut-adj-218",
+   "language": "de",
+   "column": 181,
+   "entry": "Gut (Adj.) 218",
+   "entryNumber": "COUNTED",
+   "scanPage": 113,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n113/mode/1up",
+   "themes": [
+    "work",
+    "learning"
+   ],
+   "checksum": "b62eab2c1939894ece43a3ed1a152b6cf311a3e84bfb2adac2005ff5d3020f51",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "2 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-gut-adj-219",
+   "language": "de",
+   "column": 181,
+   "entry": "Gut (Adj.) 219",
+   "entryNumber": "COUNTED",
+   "scanPage": 113,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n113/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "c1750f0a0f87d21d8b9a037521fc90da3076f1a488781a196365ffbe6f132f63",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "2 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-gut-adj-228",
+   "language": "de",
+   "column": 181,
+   "entry": "Gut (Adj.) 228",
+   "entryNumber": "COUNTED",
+   "scanPage": 113,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n113/mode/1up",
+   "themes": [
+    "relationships"
+   ],
+   "checksum": "a6b80106444f653e374cfd3a4504de0e45df864d501d589c6761328336570b0c",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-gut-adj-233",
+   "language": "de",
+   "column": 182,
+   "entry": "Gut (Adj.) 233",
+   "entryNumber": "PRINTED",
+   "scanPage": 113,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n113/mode/1up",
+   "themes": [
+    "relationships"
+   ],
+   "checksum": "228d5bdd3bc2872d184579bdd723b6ecb6ed947fdeae589a339a793801ecf87b",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-gut-adj-234",
+   "language": "de",
+   "column": 182,
+   "entry": "Gut (Adj.) 234",
+   "entryNumber": "PRINTED",
+   "scanPage": 113,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n113/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "49f9372c755226cd03d78dfdbad2c726351a1c59f228b8eef3bab3c7d8cb2788",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "2 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-gut-adj-249",
+   "language": "de",
+   "column": 182,
+   "entry": "Gut (Adj.) 249",
+   "entryNumber": "PRINTED",
+   "scanPage": 113,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n113/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "aa78fe93c7155a9b6f9e9d8703eb67b5fc234d8dc28b46b0df4b25f56020ff71",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-handwerk-96",
+   "language": "de",
+   "column": 342,
+   "entry": "Handwerk 96",
+   "entryNumber": "PRINTED",
+   "scanPage": 193,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n193/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "117ec2b2aff1096d4bc8c343c2db66497f91252210f942bddb735d513f8146bd",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-handwerk-103",
+   "language": "de",
+   "column": 342,
+   "entry": "Handwerk 103",
+   "entryNumber": "PRINTED",
+   "scanPage": 193,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n193/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "5b87b1fe64d84f5eb63abc1dd8d5850aeb5851e96b6845fdce907c68afd8c241",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "4 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-handwerk-105",
+   "language": "de",
+   "column": 342,
+   "entry": "Handwerk 105",
+   "entryNumber": "PRINTED",
+   "scanPage": 193,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n193/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "1e60416d40d988c6d60af6db6758faec61f962e8976fd3ffc6b7ac3ec0c861d6",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-heute-114",
+   "language": "de",
+   "column": 638,
+   "entry": "Heute 114",
+   "entryNumber": "PRINTED",
+   "scanPage": 341,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n341/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "f1bb751a072e833ae6d843ce75c55fcadf68d0ea943802e518edefc9d8fe24c9",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-heute-117",
+   "language": "de",
+   "column": 638,
+   "entry": "Heute 117",
+   "entryNumber": "PRINTED",
+   "scanPage": 341,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n341/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "a8937cdffba095041c06d09ba5ea5e37ca444d325aaddb1993b85e37521f7296",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-heute-120",
+   "language": "de",
+   "column": 638,
+   "entry": "Heute 120",
+   "entryNumber": "PRINTED",
+   "scanPage": 341,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n341/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "f071d9d9e52bb8c8730e5be3140df46cc7e4e39de3c9ce7c5c03e1d3352e3b9c",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-heute-121",
+   "language": "de",
+   "column": 638,
+   "entry": "Heute 121",
+   "entryNumber": "PRINTED",
+   "scanPage": 341,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n341/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "217cc6f618100a3f81f02309e147418283a84857fd28ea80ee989f011926b0d9",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-heute-123",
+   "language": "de",
+   "column": 638,
+   "entry": "Heute 123",
+   "entryNumber": "PRINTED",
+   "scanPage": 341,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n341/mode/1up",
+   "themes": [
+    "work"
+   ],
+   "checksum": "5e5dcd9af18314585498a6599495c757b865de5e709e7fced9f5480cc69152cc",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "2 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-heute-126",
+   "language": "de",
+   "column": 638,
+   "entry": "Heute 126",
+   "entryNumber": "PRINTED",
+   "scanPage": 341,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n341/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "fb370d7d6ec0a1a43f95151f97b30f17c924e15785b1a6dc0befb00c02bee683",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "2 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-hochmuth-38",
+   "language": "de",
+   "column": 694,
+   "entry": "Hochmuth 38",
+   "entryNumber": "PRINTED",
+   "scanPage": 369,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n369/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "1876725926faced4e5f68d3b54f67faa878da1654e6b4a955d67649a52d67d6b",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-hochmuethig-1",
+   "language": "de",
+   "column": 694,
+   "entry": "Hochmüthig 1",
+   "entryNumber": "PRINTED",
+   "scanPage": 369,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n369/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "f979ff835ba495d09779b9eeef5261d48757768e483260223db4494c4287987b",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-hoffnung-106",
+   "language": "de",
+   "column": 726,
+   "entry": "Hoffnung 106",
+   "entryNumber": "PRINTED",
+   "scanPage": 385,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n385/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "aeee09444e3f132c7dcc16517d9b7065b402c4d7a37f61c2743dcb424d694e01",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-hoffnung-113",
+   "language": "de",
+   "column": 726,
+   "entry": "Hoffnung 113",
+   "entryNumber": "PRINTED",
+   "scanPage": 385,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n385/mode/1up",
+   "themes": [
+    "wisdom",
+    "nature"
+   ],
+   "checksum": "3ca5c940022dd04b89c0979124f9edf4b43ecedddb3a987876e91f16f3b5f2b0",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-jung-42",
+   "language": "de",
+   "column": 1055,
+   "entry": "Jung 42",
+   "entryNumber": "PRINTED",
+   "scanPage": 546,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n546/mode/1up",
+   "themes": [
+    "learning"
+   ],
+   "checksum": "77d987629edc5890a4b4ac759e150f529c75de2f266a9fc8282770c4dfdc1cb9",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-jung-46",
+   "language": "de",
+   "column": 1055,
+   "entry": "Jung 46",
+   "entryNumber": "PRINTED",
+   "scanPage": 546,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n546/mode/1up",
+   "themes": [
+    "family"
+   ],
+   "checksum": "2a349ac1344e72216c6200c9ed3fb0b06beae32abb862dd2b2fd468eb790244c",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-jung-49",
+   "language": "de",
+   "column": 1055,
+   "entry": "Jung 49",
+   "entryNumber": "PRINTED",
+   "scanPage": 546,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n546/mode/1up",
+   "themes": [
+    "family"
+   ],
+   "checksum": "41ec1b29854913a0a704af35f258cd7bf490cb62797502e6c89622fc9f89b9e9",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-jung-58",
+   "language": "de",
+   "column": 1055,
+   "entry": "Jung 58",
+   "entryNumber": "PRINTED",
+   "scanPage": 546,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n546/mode/1up",
+   "themes": [
+    "learning",
+    "work"
+   ],
+   "checksum": "7cf1b224f596243e89ba9a9541a5e8840c5a3224002f67ec118770d3f36d18cc",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "2 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-jung-59",
+   "language": "de",
+   "column": 1055,
+   "entry": "Jung 59",
+   "entryNumber": "PRINTED",
+   "scanPage": 546,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n546/mode/1up",
+   "themes": [
+    "family"
+   ],
+   "checksum": "4fc75181c85b8ed1f951dbfed603ce4ed1a00e06b7c6535bad3c381da5f3c48d",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-jung-60",
+   "language": "de",
+   "column": 1055,
+   "entry": "Jung 60",
+   "entryNumber": "PRINTED",
+   "scanPage": 546,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n546/mode/1up",
+   "themes": [
+    "learning"
+   ],
+   "checksum": "01e65a525785bfcb8af5836391d7c73ef4600fb28c0a2fbf339d058e35e909bb",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-jung-68",
+   "language": "de",
+   "column": 1055,
+   "entry": "Jung 68",
+   "entryNumber": "PRINTED",
+   "scanPage": 546,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n546/mode/1up",
+   "themes": [
+    "learning"
+   ],
+   "checksum": "73e879158e77139739a6004fd8b0cbbd5e1263d30803dfd74db7c569ba38f7d2",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-jung-69",
+   "language": "de",
+   "column": 1055,
+   "entry": "Jung 69",
+   "entryNumber": "PRINTED",
+   "scanPage": 546,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n546/mode/1up",
+   "themes": [
+    "learning"
+   ],
+   "checksum": "7e921d6e3c16e01c82bdffea48139c0bb8d3158f9dd989fbd25499b9d5f2115f",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-kind-949",
+   "language": "de",
+   "column": 1314,
+   "entry": "Kind 949",
+   "entryNumber": "PRINTED",
+   "scanPage": 671,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n671/mode/1up",
+   "themes": [
+    "family"
+   ],
+   "checksum": "02c4eb2e8d5806db075f0cde72f50251368ee23edeaf0f9f1b2cafac69f17b45",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-kind-970",
+   "language": "de",
+   "column": 1314,
+   "entry": "Kind 970",
+   "entryNumber": "PRINTED",
+   "scanPage": 671,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n671/mode/1up",
+   "themes": [
+    "family"
+   ],
+   "checksum": "921b88ad18f593f9e3c650d690a120fa1b49d0f419a5c78271a791ff9674e846",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "2 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-kraehe-52",
+   "language": "de",
+   "column": 1565,
+   "entry": "Krähe 52",
+   "entryNumber": "COUNTED",
+   "scanPage": 797,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n797/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "93965ddd90775a6957272ee0bb83f14f52e1e573c1f12e987ab6fed22ec97535",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-kraehe-55",
+   "language": "de",
+   "column": 1565,
+   "entry": "Krähe 55",
+   "entryNumber": "COUNTED",
+   "scanPage": 797,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n797/mode/1up",
+   "themes": [
+    "relationships",
+    "nature"
+   ],
+   "checksum": "2ecf06d1148e0fe92581c92f1acf32a336df63b72ab82151358bc9dd993a5965",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-kraehe-58",
+   "language": "de",
+   "column": 1565,
+   "entry": "Krähe 58",
+   "entryNumber": "COUNTED",
+   "scanPage": 797,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n797/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "49235796833fac0db8573d9ccada1b66e9f661c6cf63888b0a538de6c058c5a5",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "4 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-kraehe-75",
+   "language": "de",
+   "column": 1565,
+   "entry": "Krähe 75",
+   "entryNumber": "COUNTED",
+   "scanPage": 797,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n797/mode/1up",
+   "themes": [
+    "family"
+   ],
+   "checksum": "6b40f2473f57020a8c2b1aa96773e9b576f80046b190900157bd716fc1df84be",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "2 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-kraehe-78",
+   "language": "de",
+   "column": 1566,
+   "entry": "Krähe 78",
+   "entryNumber": "PRINTED",
+   "scanPage": 797,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n797/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "3940bcf33585f8c44c2a44f252306980a7dc75ee7dd0046ae94ecdf6c04c665f",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-kraehe-82",
+   "language": "de",
+   "column": 1566,
+   "entry": "Krähe 82",
+   "entryNumber": "PRINTED",
+   "scanPage": 797,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n797/mode/1up",
+   "themes": [
+    "family",
+    "community"
+   ],
+   "checksum": "6801d10556ea8b649665c0b38756cbbba882b0345befd4194ddefcac1c18d119",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-kraehe-83",
+   "language": "de",
+   "column": 1566,
+   "entry": "Krähe 83",
+   "entryNumber": "PRINTED",
+   "scanPage": 797,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n797/mode/1up",
+   "themes": [
+    "nature",
+    "community"
+   ],
+   "checksum": "b8153ef7fe56518d159bd9d4986065ecb12b4110ad067fa6c202cfe4e5cc0b97",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-kutscher-2",
+   "language": "de",
+   "column": 1737,
+   "entry": "Kutscher 2",
+   "entryNumber": "COUNTED",
+   "scanPage": 883,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n883/mode/1up",
+   "themes": [
+    "travel",
+    "work"
+   ],
+   "checksum": "a8acd7ebd3ad5bdbf6a33a748d2d339e50b4eca715a2d09c9d9be3a13ce94ffc",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-kutscher-3",
+   "language": "de",
+   "column": 1737,
+   "entry": "Kutscher 3",
+   "entryNumber": "COUNTED",
+   "scanPage": 883,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n883/mode/1up",
+   "themes": [
+    "travel"
+   ],
+   "checksum": "c48b79bcb89f0719e69da59c4af846d46eba8540ea716ffff2a3553be0256d0f",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "3 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-kutscher-8",
+   "language": "de",
+   "column": 1738,
+   "entry": "Kutscher 8",
+   "entryNumber": "PRINTED",
+   "scanPage": 883,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n883/mode/1up",
+   "themes": [
+    "travel",
+    "work"
+   ],
+   "checksum": "b6b05a34fbfc8be355c83fc1be96e095e25cff552e8118e81978c4a776f6d489",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-kutschiren",
+   "language": "de",
+   "column": 1738,
+   "entry": "Kutschiren",
+   "entryNumber": "PRINTED",
+   "scanPage": 883,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n883/mode/1up",
+   "themes": [
+    "travel",
+    "learning"
+   ],
+   "checksum": "2b93563dcd60ac5331a42c138e43dac1133d5fb9065cff5b5f50604a7a6b7dfc",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-kutte-1",
+   "language": "de",
+   "column": 1738,
+   "entry": "Kutte 1",
+   "entryNumber": "PRINTED",
+   "scanPage": 883,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n883/mode/1up",
+   "themes": [
+    "community"
+   ],
+   "checksum": "96418e06e716560a2ba53855c1e982834fb773f0cc239bac1dcfe9dae4cf107a",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-lampe-1",
+   "language": "de",
+   "column": 1761,
+   "entry": "Lampe 1",
+   "entryNumber": "COUNTED",
+   "scanPage": 895,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n895/mode/1up",
+   "themes": [
+    "learning",
+    "community"
+   ],
+   "checksum": "15585b7e574467c74fc771622538b7fc48e7786792ca8d39a076ca82ab773da1",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-lampe-7",
+   "language": "de",
+   "column": 1761,
+   "entry": "Lampe 7",
+   "entryNumber": "COUNTED",
+   "scanPage": 895,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n895/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "25865b8579a559ceafd0b98b7b0bbe85f0e549029d203410765752ef9c5af64c",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-lampe-11",
+   "language": "de",
+   "column": 1761,
+   "entry": "Lampe 11",
+   "entryNumber": "COUNTED",
+   "scanPage": 895,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n895/mode/1up",
+   "themes": [
+    "family",
+    "community"
+   ],
+   "checksum": "cc3d776a0c9f8a9419965d755ef5af03a85e373ba36e64015c1cc544b6cab82f",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "2 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-lampe-13",
+   "language": "de",
+   "column": 1761,
+   "entry": "Lampe 13",
+   "entryNumber": "COUNTED",
+   "scanPage": 895,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n895/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "647d47b190b5814134cf5eeff6ce1ebfd984887e267767d7276901009fe8f292",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-lampe-16",
+   "language": "de",
+   "column": 1762,
+   "entry": "Lampe 16",
+   "entryNumber": "PRINTED",
+   "scanPage": 895,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n895/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "e6b2371ca54b66095edada783b9400a0ba08770edff571d572528aadc7bb12cf",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-lampe-17",
+   "language": "de",
+   "column": 1762,
+   "entry": "Lampe 17",
+   "entryNumber": "PRINTED",
+   "scanPage": 895,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n895/mode/1up",
+   "themes": [
+    "work",
+    "learning"
+   ],
+   "checksum": "5e7369b40fb183934a2886d4b97799b55665d9290164871b79dad844ef23b682",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-lampe-18",
+   "language": "de",
+   "column": 1762,
+   "entry": "Lampe 18",
+   "entryNumber": "PRINTED",
+   "scanPage": 895,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n895/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "cdf8fd5c4db16c4eb97e2091a95120f17d24d44fb4c13a70a8ebff85baf5f3bc",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "1 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-laemplein-1",
+   "language": "de",
+   "column": 1762,
+   "entry": "Lämplein 1",
+   "entryNumber": "PRINTED",
+   "scanPage": 895,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n895/mode/1up",
+   "themes": [
+    "wisdom"
+   ],
+   "checksum": "0b87532fe80a7b74f5a3e2d3d726b807c607cfc85c8443151dbbae0579f2faa3",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-laub-2",
+   "language": "de",
+   "column": 1806,
+   "entry": "Laub 2",
+   "entryNumber": "PRINTED",
+   "scanPage": 917,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n917/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "573d7d7292f898a6c01841dca4a454f9389519653942c5aa1a63fef5c750cc15",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "2 letters differ",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-laub-3",
+   "language": "de",
+   "column": 1806,
+   "entry": "Laub 3",
+   "entryNumber": "PRINTED",
+   "scanPage": 917,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n917/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "5857a88a79d3453705e83d338ec83e94a525abc38b90c9ab5feb257b5eec5a30",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-laub-9",
+   "language": "de",
+   "column": 1806,
+   "entry": "Laub 9",
+   "entryNumber": "PRINTED",
+   "scanPage": 917,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n917/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "455a0835ec4427ef30a2652c94fdd1a97197e64525e5c23add8cf30a17478ac1",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  },
+  {
+   "id": "de-laub-12",
+   "language": "de",
+   "column": 1806,
+   "entry": "Laub 12",
+   "entryNumber": "PRINTED",
+   "scanPage": 917,
+   "sourceUrl": "https://archive.org/details/deutschessprich00sprigoog/page/n917/mode/1up",
+   "themes": [
+    "nature"
+   ],
+   "checksum": "c973edd4e52b79368aa5e877e67395cc7e6bf54f7cac728fa71d1a1a1e122b06",
+   "status": "VERIFIED_ON_PAGE_IMAGE",
+   "machineText": "identical letters",
+   "humanReview": "PENDING"
+  }
+ ],
+ "nearVariants": [
+  {
+   "kept": "hu-4874",
+   "note": "Two forms under one number in the book; one entry, the other form is shown on its page."
+  },
+  {
+   "kept": "ro-11",
+   "leftOut": [
+    "Zanne 1"
+   ],
+   "note": "Same thought with ox and egg."
+  },
+  {
+   "kept": "ro-3629",
+   "leftOut": [
+    "Zanne 3748"
+   ],
+   "note": "Nearly the same words."
+  },
+  {
+   "kept": "ro-3635",
+   "leftOut": [
+    "Zanne 3639"
+   ],
+   "note": "Nearly the same words."
+  },
+  {
+   "kept": "ro-1148",
+   "leftOut": [
+    "Zanne 1147",
+    "Zanne 1149"
+   ],
+   "note": "Same picture."
+  },
+  {
+   "kept": "de-heute-117",
+   "leftOut": [
+    "Heute 116"
+   ],
+   "note": "Nearly the same words."
+  },
+  {
+   "kept": "de-jung-49",
+   "leftOut": [
+    "Jung 51"
+   ],
+   "note": "Same thought."
+  },
+  {
+   "kept": "de-jung-68",
+   "alsoKept": [
+    "de-jung-69"
+   ],
+   "note": "Related, but different sayings."
+  },
+  {
+   "kept": "de-jung-58",
+   "alsoKept": [
+    "de-jung-59"
+   ],
+   "note": "Related, but different sayings."
+  },
+  {
+   "kept": "hu-3335",
+   "alsoKept": [
+    "hu-5419"
+   ],
+   "note": "Same thought, different words; for a person to decide."
+  }
+ ],
+ "editorialReview": [
+  {
+   "ids": [
+    "hu-2654",
+    "hu-3401",
+    "en-hunger-in-frost",
+    "en-all-covet"
+   ],
+   "note": "Rough or stern in tone, not directed at a group. A person should decide whether they suit the page."
+  },
+  {
+   "ids": [
+    "de-langeweile-5",
+    "de-heute-120",
+    "de-kraehe-82"
+   ],
+   "note": "Humorous or regional; Wander also records younger sayings. A person should confirm that they are felt to be proverbs."
+  }
+ ],
+ "leftOutOnPurpose": "On the pages that were read, sayings that mock a people, a religion, women, the poor or people with disabilities were not taken over. They stay in the scanned books, unchanged and uncommented."
+}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lassú Gyalu Asztalosműhely</title>
+<link rel="stylesheet" href="../src/festina-lente.css">
+<style>
+  /* the website's own style: it was here before the component */
+  body { margin: 0; background: #f4efe8; color: #33261c; font: 1.05rem/1.6 "Trebuchet MS", Verdana, sans-serif; }
+  header, main, footer { max-width: 62rem; margin: 0 auto; padding: 1.5rem 1rem; }
+  h1, h2 { font-weight: 600; letter-spacing: .01em; }
+  button { font: inherit; }
+  .btn { padding: .6rem 1.4rem; border: 2px solid #7a4a24; border-radius: 3px; background: #7a4a24; color: #fff; cursor: pointer; }
+  .btn:hover { background: #5f381a; }
+  .btn:focus-visible { outline: 3px solid #1d6fd6; outline-offset: 2px; }
+  .works { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr)); }
+  .works li { background: #fff; border-bottom: 3px solid #c9ab8a; }
+  .works b { display: block; padding: .6rem .8rem; font-weight: 500; }
+  .wood { display: block; aspect-ratio: 4 / 3; background: repeating-linear-gradient(var(--a), var(--c) 0 6px, var(--d) 6px 9px, var(--c) 9px 17px, var(--d) 17px 18px); }
+  /* two wishes about the component: the colour of its progress bar, and space above it */
+  #munkak { --fl-accent: #7a4a24; --fl-bar-margin: 1.6rem 0 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Lassú Gyalu Asztalosműhely</h1>
+  <p>Kitalált műhely, példaoldal. Bútor fából, sietség nélkül.</p>
+  <button type="button" class="btn" id="ajanlat">Ajánlatot kérek</button>
+</header>
+<main>
+  <h2>Munkáink</h2>
+  <!-- small gallery: six at a time; the buttons are the website's own (class "btn"), Collapse is left out -->
+  <section id="munkak" data-festina-lente data-fl-modes="turtle rabbit" data-fl-step="6" data-fl-button-class="btn" data-fl-collapse="false">
+    <ul class="works" data-fl-items>
+      <li><span class="wood" style="--a: 0deg; --c: hsl(20 45% 42%); --d: hsl(20 45% 33%)" aria-hidden="true"></span><b>Tölgy étkezőasztal</b></li>
+      <li><span class="wood" style="--a: 37deg; --c: hsl(27 45% 53%); --d: hsl(27 45% 44%)" aria-hidden="true"></span><b>Diófa polc</b></li>
+      <li><span class="wood" style="--a: 74deg; --c: hsl(34 45% 64%); --d: hsl(34 45% 55%)" aria-hidden="true"></span><b>Kerti pad</b></li>
+      <li><span class="wood" style="--a: 111deg; --c: hsl(23 45% 45%); --d: hsl(23 45% 36%)" aria-hidden="true"></span><b>Bükk szék</b></li>
+      <li><span class="wood" style="--a: 148deg; --c: hsl(30 45% 56%); --d: hsl(30 45% 47%)" aria-hidden="true"></span><b>Bölcső körtefából</b></li>
+      <li><span class="wood" style="--a: 5deg; --c: hsl(37 45% 67%); --d: hsl(37 45% 58%)" aria-hidden="true"></span><b>Könyvszekrény</b></li>
+      <li><span class="wood" style="--a: 42deg; --c: hsl(26 45% 48%); --d: hsl(26 45% 39%)" aria-hidden="true"></span><b>Előszobafal</b></li>
+      <li><span class="wood" style="--a: 79deg; --c: hsl(33 45% 59%); --d: hsl(33 45% 50%)" aria-hidden="true"></span><b>Fűszertartó</b></li>
+      <li><span class="wood" style="--a: 116deg; --c: hsl(22 45% 70%); --d: hsl(22 45% 61%)" aria-hidden="true"></span><b>Íróasztal</b></li>
+      <li><span class="wood" style="--a: 153deg; --c: hsl(29 45% 51%); --d: hsl(29 45% 42%)" aria-hidden="true"></span><b>Kis zsámoly</b></li>
+      <li><span class="wood" style="--a: 10deg; --c: hsl(36 45% 62%); --d: hsl(36 45% 53%)" aria-hidden="true"></span><b>Cseresznyefa komód</b></li>
+      <li><span class="wood" style="--a: 47deg; --c: hsl(25 45% 43%); --d: hsl(25 45% 34%)" aria-hidden="true"></span><b>Virágláda</b></li>
+      <li><span class="wood" style="--a: 84deg; --c: hsl(32 45% 54%); --d: hsl(32 45% 45%)" aria-hidden="true"></span><b>Műhelypad</b></li>
+      <li><span class="wood" style="--a: 121deg; --c: hsl(21 45% 65%); --d: hsl(21 45% 56%)" aria-hidden="true"></span><b>Tükörkeret</b></li>
+      <li><span class="wood" style="--a: 158deg; --c: hsl(28 45% 46%); --d: hsl(28 45% 37%)" aria-hidden="true"></span><b>Hímzőkeret</b></li>
+      <li><span class="wood" style="--a: 15deg; --c: hsl(35 45% 57%); --d: hsl(35 45% 48%)" aria-hidden="true"></span><b>Játékvonat</b></li>
+      <li><span class="wood" style="--a: 52deg; --c: hsl(24 45% 68%); --d: hsl(24 45% 59%)" aria-hidden="true"></span><b>Kenyérvágó deszka</b></li>
+      <li><span class="wood" style="--a: 89deg; --c: hsl(31 45% 49%); --d: hsl(31 45% 40%)" aria-hidden="true"></span><b>Ablaktábla</b></li>
+      <li><span class="wood" style="--a: 126deg; --c: hsl(20 45% 60%); --d: hsl(20 45% 51%)" aria-hidden="true"></span><b>Kisszék</b></li>
+      <li><span class="wood" style="--a: 163deg; --c: hsl(27 45% 71%); --d: hsl(27 45% 62%)" aria-hidden="true"></span><b>Madáretető</b></li>
+      <li><span class="wood" style="--a: 20deg; --c: hsl(34 45% 52%); --d: hsl(34 45% 43%)" aria-hidden="true"></span><b>Ruhásláda</b></li>
+      <li><span class="wood" style="--a: 57deg; --c: hsl(23 45% 63%); --d: hsl(23 45% 54%)" aria-hidden="true"></span><b>Olvasóállvány</b></li>
+    </ul>
+  </section>
+</main>
+<footer><p>Minden darab egyedi. A képek helyén itt csak faminta van.</p></footer>
+<script src="../src/festina-lente.js"></script>
+</body>
+</html>

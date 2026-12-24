@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All three, with settings</title>
+<link rel="stylesheet" href="../src/festina-lente.css">
+<style>
+  :root { --paper: #fff; --ink: #222; --line: #ccc; --accent: #2f5d46; color-scheme: light; }
+  :root[data-theme="dark"] { --paper: #14201b; --ink: #ece4d2; --line: #3b5246; --accent: #a7d7b8; color-scheme: dark; }
+  @media (prefers-color-scheme: dark) { :root[data-theme="auto"] { --paper: #14201b; --ink: #ece4d2; --line: #3b5246; --accent: #a7d7b8; color-scheme: dark; } }
+  body { max-width: 44rem; margin: 0 auto; padding: 1rem; background: var(--paper); color: var(--ink); font: 1.05rem/1.6 system-ui, sans-serif; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+  header button, select { min-width: 2.75rem; min-height: 2.75rem; border: 1px solid var(--line); border-radius: .5rem; background: none; color: inherit; font: inherit; cursor: pointer; }
+  .slot { display: inline-flex; min-width: 2.75rem; }      /* room for Reset is always there: nothing moves when it appears */
+  #settings { padding: .5rem 1rem; border: 1px solid var(--line); border-radius: .5rem; }
+  #settings label { display: flex; align-items: center; gap: .6rem; min-height: 2.75rem; }
+  #letters li { padding: .5rem 0; border-bottom: 1px dotted var(--line); }
+  #letters { --fl-accent: var(--accent); --fl-border: var(--line); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Letters</h1>
+  <div>
+    <button type="button" id="gear" aria-expanded="false" aria-controls="settings" aria-label="Settings">⚙</button>
+    <span class="slot"><button type="button" id="reset" hidden>↺</button></span>
+  </div>
+</header>
+<!-- only settings this page really has: no language, no flags, no text size -->
+<div id="settings" hidden>
+  <label>Colours <select id="theme"><option value="auto">as the system</option><option value="light">light</option><option value="dark">dark</option></select></label>
+  <label><input type="checkbox" id="remember"> Remember in this browser</label>
+</div>
+
+<section id="letters"><ol data-fl-items></ol></section>
+<p>This is the end of the page. Automatic loading rests after four batches, so that you can get here.</p>
+
+<script src="../src/festina-lente.js" data-fl-manual></script>
+<script src="../src/festina-prefs.js"></script>
+<script>
+(function () {
+  'use strict';
+  const $ = id => document.getElementById(id);
+
+  // ── the visitor's settings; "mode" is remembered because the visitor chose it, never because it exists ──
+  const prefs = FestinaPrefs.create({ namespace: 'letters-example', defaults: { theme: 'auto', mode: 'manual' }, values: { theme: ['auto', 'light', 'dark'], mode: ['manual', 'auto'] } });
+  function apply() {
+    document.documentElement.dataset.theme = $('theme').value = prefs.get('theme');
+    $('remember').checked = prefs.persistent;
+    if (FestinaLente.getMode() !== prefs.get('mode')) FestinaLente.setMode(prefs.get('mode'));
+  }
+  $('theme').addEventListener('change', e => prefs.set('theme', e.target.value));
+  $('remember').addEventListener('change', e => prefs.setPersistence(e.target.checked));
+  $('gear').addEventListener('click', () => { const open = $('settings').hidden; $('settings').hidden = !open; $('gear').setAttribute('aria-expanded', String(open)); });
+  document.addEventListener('festina-lente:mode', e => { if (prefs.get('mode') !== e.detail.mode) prefs.set('mode', e.detail.mode); });
+  prefs.on(apply);
+  // Reset shows itself only when something differs from the defaults, and puts back only this page's own settings
+  FestinaPrefs.bindReset(prefs, $('reset'), { labels: { theme: 'colours', mode: 'loading' }, describe: names => 'Restores: ' + names.join(', ') + '. The open list stays as it is.', focusAfter: () => $('gear') });
+  apply();
+
+  // ── the list: all three ways; the scroll button is the only thing that starts automatic loading ──
+  const TOTAL = 120;
+  const load = async ({ consumed, limit, signal }) => {       // your server; here a short pause and invented letters
+    await new Promise((ok, no) => { const id = setTimeout(ok, 200); signal.addEventListener('abort', () => { clearTimeout(id); no(new Error('aborted')); }); });
+    return { total: TOTAL, items: Array.from({ length: Math.min(limit, TOTAL - consumed) }, (_, i) => ({ id: consumed + i + 1 })) };
+  };
+  FestinaLente.create($('letters'), {
+    modes: ['turtle', 'rabbit', 'scroll'], step: 10, total: TOTAL, provider: load,
+    render(item) { const li = document.createElement('li'); li.textContent = 'Letter no. ' + item.id; return li; }
+  });
+})();
+</script>
+</body>
+</html>

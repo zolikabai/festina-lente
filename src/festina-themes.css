@@ -1,0 +1,81 @@
+/*! Festina Lente themes v0.1.0 — optional. Load after festina-lente.css, then: <section data-fl-theme="modern">.
+ *  native · classic · editorial · modern · playful · contrast.  Different collections may use different themes.
+ *  Dark page: put data-fl-scheme="dark" on the collection or any ancestor ("auto" follows the visitor's system).
+ *  Override any --fl-* property on the element that carries data-fl-theme.
+ *  MIT License. Copyright (c) 2026 Zoltán Kabai. https://festina-lente.kabai.name/ */
+
+/* every theme starts from the component's own defaults, so themes never leak into each other */
+[data-fl-theme] {
+  --fl-accent: initial; --fl-accent-ink: initial; --fl-color: initial; --fl-muted: initial; --fl-font: initial;
+  --fl-bg: initial; --fl-bg-hover: initial; --fl-btn-color: initial; --fl-border: initial; --fl-border-width: initial;
+  --fl-step-bg: initial; --fl-step-bg-hover: initial; --fl-step-color: initial; --fl-step-border: initial; --fl-step-weight: initial;
+  --fl-radius: initial; --fl-gap: initial; --fl-btn-pad: initial; --fl-touch: initial; --fl-icon-size: initial;
+  --fl-focus: initial; --fl-focus-width: initial; --fl-collapse-border-style: initial; --fl-status-size: initial;
+  --fl-meter-height: initial; --fl-meter-radius: initial; --fl-meter-track: initial; --fl-meter-loaded: initial; --fl-meter-pos: initial;
+}
+
+/* native: nothing but the page's own font and text colour */
+
+[data-fl-theme="classic"] {
+  --fl-accent: #2f5d46; --fl-muted: #6b6152; --fl-border: #a2937a; --fl-focus: #1d6fd6;
+  --fl-step-bg: #efe6d6; --fl-step-color: #2b2620; --fl-step-border: transparent; --fl-step-bg-hover: #e4d8c2; --fl-bg-hover: rgba(162, 147, 122, .18);
+}
+[data-fl-theme="editorial"] {
+  --fl-accent: #7a2e2e; --fl-font: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Noto Serif", serif;
+  --fl-radius: 0; --fl-gap: 1.4rem; --fl-btn-pad: .15em; --fl-border: currentColor; --fl-step-border: var(--fl-accent);
+  --fl-step-weight: 400; --fl-bg-hover: transparent; --fl-icon-size: 1em; --fl-collapse-border-style: dotted;
+  --fl-meter-height: 1px; --fl-meter-track: rgba(128, 128, 128, .55);
+}
+[data-fl-theme="editorial"] .fl-btn { border-width: 0 0 1px; }
+[data-fl-theme="editorial"] .fl-btn:hover { border-bottom-width: 2px; }
+[data-fl-theme="editorial"] .fl-status { font-style: italic; }
+
+[data-fl-theme="modern"] {
+  --fl-accent: #1f4bd8; --fl-accent-ink: #fff; --fl-radius: .5rem; --fl-btn-pad: 1.15em; --fl-focus: currentColor;
+  --fl-step-bg: var(--fl-accent); --fl-step-color: var(--fl-accent-ink); --fl-step-border: transparent; --fl-step-bg-hover: var(--fl-accent);
+  --fl-border: rgba(128, 128, 128, .8); --fl-collapse-border-style: solid; --fl-meter-height: .25rem; --fl-meter-radius: 0;
+}
+[data-fl-theme="modern"] .fl-lente:hover, [data-fl-theme="modern"] .fl-festina:hover { box-shadow: inset 0 0 0 2px var(--fl-accent-ink); }
+
+[data-fl-theme="playful"] {
+  --fl-accent: #b3341f; --fl-radius: 1.3rem 1.3rem 1.3rem .35rem; --fl-border-width: 2px; --fl-border: var(--fl-accent); --fl-focus: #1d6fd6;
+  --fl-step-bg: #ffe3b0; --fl-step-color: #5b2412; --fl-step-border: var(--fl-accent); --fl-step-bg-hover: #ffd38a;
+  --fl-icon-size: 1.55em; --fl-gap: .8rem; --fl-meter-height: .65rem;
+}
+[data-fl-theme="contrast"] {
+  --fl-accent: #000; --fl-accent-ink: #fff; --fl-border: #000; --fl-border-width: 3px; --fl-radius: .25rem; --fl-focus: #0046c7; --fl-focus-width: 5px;
+  --fl-color: #000; --fl-muted: #000; --fl-status-size: 1em; --fl-bg: #fff; --fl-btn-color: #000; --fl-bg-hover: #ffe873; --fl-step-weight: 700;
+  --fl-step-bg: var(--fl-accent); --fl-step-color: var(--fl-accent-ink); --fl-step-border: var(--fl-accent); --fl-step-bg-hover: var(--fl-accent);
+  --fl-collapse-border-style: solid; --fl-meter-height: .8rem; --fl-meter-radius: 0; --fl-meter-track: #a8a8a8; --fl-meter-pos: #0046c7;
+}
+[data-fl-theme="contrast"] .fl-lente:hover, [data-fl-theme="contrast"] .fl-festina:hover { text-decoration: underline; text-decoration-thickness: 3px; }
+
+/* dark pages (native needs nothing: it takes the page's colours) */
+[data-fl-scheme="dark"] [data-fl-theme="classic"], [data-fl-scheme="dark"][data-fl-theme="classic"] {
+  --fl-accent: #a7d7b8; --fl-muted: #b7c2b4; --fl-border: #6f9080; --fl-focus: #ffd479;
+  --fl-step-bg: #28473a; --fl-step-color: #ece4d2; --fl-step-bg-hover: #345a4a;
+}
+[data-fl-scheme="dark"] [data-fl-theme="editorial"], [data-fl-scheme="dark"][data-fl-theme="editorial"] { --fl-accent: #e5aca0; }
+[data-fl-scheme="dark"] [data-fl-theme="modern"], [data-fl-scheme="dark"][data-fl-theme="modern"] { --fl-accent: #9db9ff; --fl-accent-ink: #0b1430; }
+[data-fl-scheme="dark"] [data-fl-theme="playful"], [data-fl-scheme="dark"][data-fl-theme="playful"] {
+  --fl-accent: #ffb199; --fl-step-bg: #5a2a1c; --fl-step-color: #ffe9c7; --fl-step-bg-hover: #713626; --fl-focus: #ffd479;
+}
+[data-fl-scheme="dark"] [data-fl-theme="contrast"], [data-fl-scheme="dark"][data-fl-theme="contrast"] {
+  --fl-accent: #fff; --fl-accent-ink: #000; --fl-border: #fff; --fl-focus: #ffe14d; --fl-color: #fff; --fl-muted: #fff; --fl-bg: #000; --fl-btn-color: #fff;
+  --fl-bg-hover: #333; --fl-meter-track: #6b6b6b; --fl-meter-pos: #ffe14d;
+}
+@media (prefers-color-scheme: dark) {
+  [data-fl-scheme="auto"] [data-fl-theme="classic"], [data-fl-scheme="auto"][data-fl-theme="classic"] {
+    --fl-accent: #a7d7b8; --fl-muted: #b7c2b4; --fl-border: #6f9080; --fl-focus: #ffd479;
+    --fl-step-bg: #28473a; --fl-step-color: #ece4d2; --fl-step-bg-hover: #345a4a;
+  }
+  [data-fl-scheme="auto"] [data-fl-theme="editorial"], [data-fl-scheme="auto"][data-fl-theme="editorial"] { --fl-accent: #e5aca0; }
+  [data-fl-scheme="auto"] [data-fl-theme="modern"], [data-fl-scheme="auto"][data-fl-theme="modern"] { --fl-accent: #9db9ff; --fl-accent-ink: #0b1430; }
+  [data-fl-scheme="auto"] [data-fl-theme="playful"], [data-fl-scheme="auto"][data-fl-theme="playful"] {
+    --fl-accent: #ffb199; --fl-step-bg: #5a2a1c; --fl-step-color: #ffe9c7; --fl-step-bg-hover: #713626; --fl-focus: #ffd479;
+  }
+  [data-fl-scheme="auto"] [data-fl-theme="contrast"], [data-fl-scheme="auto"][data-fl-theme="contrast"] {
+    --fl-accent: #fff; --fl-accent-ink: #000; --fl-border: #fff; --fl-focus: #ffe14d; --fl-color: #fff; --fl-muted: #fff; --fl-bg: #000; --fl-btn-color: #fff;
+    --fl-bg-hover: #333; --fl-meter-track: #6b6b6b; --fl-meter-pos: #ffe14d;
+  }
+}

@@ -1,0 +1,31 @@
+/* Festina Lente demo — the three worlds: Proverbia, Memoria, In Vivo (not part of the component). */
+.worlds { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-block: 1px solid var(--line); scroll-margin-top: .5rem; }
+.worlds li + li { border-inline-start: 1px solid var(--line); }
+.worlds a { display: block; height: 100%; padding: .9rem 1rem; text-decoration: none; border-bottom: 3px solid transparent; }
+.worlds a:hover { background: var(--paper-2); } .worlds a[aria-current] { border-bottom-color: var(--accent); background: var(--card); }
+.worlds .num { font-family: var(--sans); font-size: .8rem; color: var(--muted); margin-inline-end: .5rem; }
+.worlds strong { font-weight: 400; letter-spacing: .1em; color: var(--accent); }
+.worlds small { display: block; font-size: .92rem; line-height: 1.4; color: var(--muted); }
+@media (max-width: 44rem) { .worlds { grid-template-columns: 1fr; } .worlds li + li { border-inline-start: 0; border-top: 1px solid var(--line); } .worlds a { padding: .6rem .8rem; } }
+[data-world][hidden] { display: none; }
+
+.proverbs { list-style: none; margin: 0; padding: 0; }
+.proverb a { display: block; padding: .8rem .2rem; border-bottom: 1px dotted var(--line); text-decoration: none; overflow-wrap: anywhere; }
+.proverb a:hover .text { text-decoration: underline; text-underline-offset: .15em; }
+.proverb .text { display: block; font-size: 1.15rem; line-height: 1.45; } .proverb .text span { display: block; }
+.proverb .place { text-transform: none; letter-spacing: 0; }
+.prov-count { flex: 1 1 100%; margin: 0; font-family: var(--sans); font-size: .92rem; color: var(--muted); }
+.prov-try { margin-top: 1rem; font-family: var(--sans); font-size: .92rem; } .prov-try summary { min-height: 2.75rem; padding: .6rem 0; cursor: pointer; color: var(--muted); }
+
+.words { list-style: none; margin: 0; padding: 0; } .word { padding: 1.6rem 0; border-bottom: 1px solid var(--line); }
+.mem:focus { outline: none; } .mem.is-target { box-shadow: -4px 0 0 var(--accent); } .word.is-target { padding-inline-start: 1rem; } .mem:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
+.word figure, .art figure { margin: 0; } .word blockquote { margin: 0; font-size: clamp(1.2rem, 3.4vw, 1.5rem); line-height: 1.5; } .word blockquote span { display: block; } .word blockquote .gap { height: .8em; } .word .verse span { padding-inline-start: 1.2em; text-indent: -1.2em; }
+.credit { margin: .9rem 0 0; } .credit .by { display: block; } .credit .life { color: var(--muted); font-family: var(--sans); font-size: .85rem; } .credit cite { display: block; color: var(--accent); }
+.content-lang { flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .7rem; font-family: var(--sans); font-size: .95rem; }
+.content-lang select { min-height: 2.75rem; padding: 0 .7rem; border: 1px solid var(--line); border-radius: .6rem; background: var(--card); color: inherit; font: inherit; } .credit cite { font-style: italic; } .credit .meta { display: block; color: var(--muted); font-size: .92rem; font-family: var(--sans); }
+.mem-tools { display: flex; flex-wrap: wrap; gap: 0 1.1rem; align-items: center; font-family: var(--sans); font-size: .92rem; margin-top: .3rem; }
+.mem-tools a, .mem-tools button { display: inline-flex; align-items: center; min-height: 2.75rem; } .mem-tools button { border: 0; padding: 0; background: none; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; }
+.mem details { font-family: var(--sans); font-size: .92rem; } .mem summary { min-height: 2.75rem; padding: .6rem 0; cursor: pointer; text-decoration: underline; text-underline-offset: .15em; } .mem details p { margin: .2rem 0; } .mem .fine { color: var(--muted); overflow-wrap: anywhere; }
+.gallery { align-items: start; } .art img { display: block; width: 100%; height: auto; max-height: 38rem; object-fit: contain; border-radius: .4rem; background: var(--paper-2); }
+.mem-note { font-family: var(--sans); } .file-note { opacity: .8; margin-left: -.7rem; } .copy-note { flex-basis: 100%; margin: 0; overflow-wrap: anywhere; } .copy-note:empty, .mem-note:empty { display: none; }
+.vivo { margin: 2.5rem 0; } .vivo p { max-width: 42rem; } .vivo .principle { font-style: italic; color: var(--accent); }

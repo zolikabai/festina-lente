@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Festina Lente — static HTML example</title>
+<link rel="stylesheet" href="../src/festina-lente.css">
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
+  section { border: 1px solid #ccc; border-radius: .6rem; padding: 1rem 1.2rem; margin: 1.5rem 0; }
+  .my-list { --fl-accent: #2f5d46; }
+</style>
+</head>
+<body>
+<h1>Static HTML example</h1>
+<p>All items are in the HTML. Without JavaScript every item is visible. With JavaScript, the first 12 are shown and the visitor chooses the pace.
+  Hiding existing HTML does <strong>not</strong> reduce what is downloaded; use a provider for that (see <a href="provider.html">provider.html</a>).</p>
+
+<section class="my-list" id="book" data-festina-lente data-fl-step="12" aria-labelledby="book-h">
+  <h2 id="book-h">A book of 40 chapters</h2>
+  <ol data-fl-items>
+      <li id="book-1"><a href="#book-1">Chapter 1</a></li>
+      <li id="book-2"><a href="#book-2">Chapter 2</a></li>
+      <li id="book-3"><a href="#book-3">Chapter 3</a></li>
+      <li id="book-4"><a href="#book-4">Chapter 4</a></li>
+      <li id="book-5"><a href="#book-5">Chapter 5</a></li>
+      <li id="book-6"><a href="#book-6">Chapter 6</a></li>
+      <li id="book-7"><a href="#book-7">Chapter 7</a></li>
+      <li id="book-8"><a href="#book-8">Chapter 8</a></li>
+      <li id="book-9"><a href="#book-9">Chapter 9</a></li>
+      <li id="book-10"><a href="#book-10">Chapter 10</a></li>
+      <li id="book-11"><a href="#book-11">Chapter 11</a></li>
+      <li id="book-12"><a href="#book-12">Chapter 12</a></li>
+      <li id="book-13"><a href="#book-13">Chapter 13</a></li>
+      <li id="book-14"><a href="#book-14">Chapter 14</a></li>
+      <li id="book-15"><a href="#book-15">Chapter 15</a></li>
+      <li id="book-16"><a href="#book-16">Chapter 16</a></li>
+      <li id="book-17"><a href="#book-17">Chapter 17</a></li>
+      <li id="book-18"><a href="#book-18">Chapter 18</a></li>
+      <li id="book-19"><a href="#book-19">Chapter 19</a></li>
+      <li id="book-20"><a href="#book-20">Chapter 20</a></li>
+      <li id="book-21"><a href="#book-21">Chapter 21</a></li>
+      <li id="book-22"><a href="#book-22">Chapter 22</a></li>
+      <li id="book-23"><a href="#book-23">Chapter 23</a></li>
+      <li id="book-24"><a href="#book-24">Chapter 24</a></li>
+      <li id="book-25"><a href="#book-25">Chapter 25</a></li>
+      <li id="book-26"><a href="#book-26">Chapter 26</a></li>
+      <li id="book-27"><a href="#book-27">Chapter 27</a></li>
+      <li id="book-28"><a href="#book-28">Chapter 28</a></li>
+      <li id="book-29"><a href="#book-29">Chapter 29</a></li>
+      <li id="book-30"><a href="#book-30">Chapter 30</a></li>
+      <li id="book-31"><a href="#book-31">Chapter 31</a></li>
+      <li id="book-32"><a href="#book-32">Chapter 32</a></li>
+      <li id="book-33"><a href="#book-33">Chapter 33</a></li>
+      <li id="book-34"><a href="#book-34">Chapter 34</a></li>
+      <li id="book-35"><a href="#book-35">Chapter 35</a></li>
+      <li id="book-36"><a href="#book-36">Chapter 36</a></li>
+      <li id="book-37"><a href="#book-37">Chapter 37</a></li>
+      <li id="book-38"><a href="#book-38">Chapter 38</a></li>
+      <li id="book-39"><a href="#book-39">Chapter 39</a></li>
+      <li id="book-40"><a href="#book-40">Chapter 40</a></li>
+  </ol>
+</section>
+
+<section id="boundary" data-festina-lente aria-labelledby="boundary-h">
+  <h2 id="boundary-h">Exactly 24 items</h2>
+  <ul data-fl-items>
+      <li id="b-1"><a href="#b-1">Item 1</a></li>
+      <li id="b-2"><a href="#b-2">Item 2</a></li>
+      <li id="b-3"><a href="#b-3">Item 3</a></li>
+      <li id="b-4"><a href="#b-4">Item 4</a></li>
+      <li id="b-5"><a href="#b-5">Item 5</a></li>
+      <li id="b-6"><a href="#b-6">Item 6</a></li>
+      <li id="b-7"><a href="#b-7">Item 7</a></li>
+      <li id="b-8"><a href="#b-8">Item 8</a></li>
+      <li id="b-9"><a href="#b-9">Item 9</a></li>
+      <li id="b-10"><a href="#b-10">Item 10</a></li>
+      <li id="b-11"><a href="#b-11">Item 11</a></li>
+      <li id="b-12"><a href="#b-12">Item 12</a></li>
+      <li id="b-13"><a href="#b-13">Item 13</a></li>
+      <li id="b-14"><a href="#b-14">Item 14</a></li>
+      <li id="b-15"><a href="#b-15">Item 15</a></li>
+      <li id="b-16"><a href="#b-16">Item 16</a></li>
+      <li id="b-17"><a href="#b-17">Item 17</a></li>
+      <li id="b-18"><a href="#b-18">Item 18</a></li>
+      <li id="b-19"><a href="#b-19">Item 19</a></li>
+      <li id="b-20"><a href="#b-20">Item 20</a></li>
+      <li id="b-21"><a href="#b-21">Item 21</a></li>
+      <li id="b-22"><a href="#b-22">Item 22</a></li>
+      <li id="b-23"><a href="#b-23">Item 23</a></li>
+      <li id="b-24"><a href="#b-24">Item 24</a></li>
+  </ul>
+</section>
+
+<section id="few" data-festina-lente aria-labelledby="few-h">
+  <h2 id="few-h">Fewer items than one step (5)</h2>
+  <ul data-fl-items>
+      <li id="f-1"><a href="#f-1">Item 1</a></li>
+      <li id="f-2"><a href="#f-2">Item 2</a></li>
+      <li id="f-3"><a href="#f-3">Item 3</a></li>
+      <li id="f-4"><a href="#f-4">Item 4</a></li>
+      <li id="f-5"><a href="#f-5">Item 5</a></li>
+  </ul>
+</section>
+
+<section id="one" data-festina-lente aria-labelledby="one-h">
+  <h2 id="one-h">A single item</h2>
+  <ul data-fl-items>
+      <li id="o-1"><a href="#o-1">Item 1</a></li>
+  </ul>
+</section>
+
+<section id="none" data-festina-lente data-fl-hide-complete="false" aria-labelledby="none-h">
+  <h2 id="none-h">An empty collection</h2>
+  <ul data-fl-items></ul>
+</section>
+
+<script defer src="../src/festina-lente.js"></script>
+</body>
+</html>
